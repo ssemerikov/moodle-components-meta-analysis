@@ -15,10 +15,3 @@ __pycache__/
 # Assembles the manuscript .tex from the frozen preamble, the body and out/tables.tex.
 # The manuscript is not part of this repository, so neither is its build script.
 assemble.py
-
-# Manuscript prose, spliced into the .tex by assemble.py. Same reason as assemble.py:
-# the manuscript is not part of this repository.
-new_body.tex
-
-# Working note to the co-authors listing full texts still to be fetched by hand.
-NEED_FROM_AUTHOR.md
