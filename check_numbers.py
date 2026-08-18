@@ -66,9 +66,9 @@ def blocks(text):
 def main():
     manuscript = os.path.join(SRC, "paper_f7.tex")
     if not os.path.exists(manuscript):
-        print(f"no manuscript at {manuscript}: check 1 (generated tables appear verbatim in\n"
-              "the manuscript) and check 2 (prose correlations trace to the analysis output)\n"
-              "both compare against the article source, which is not part of this repository.")
+        print(f"no manuscript at {manuscript}: check 1 (the manuscript's tables still say what\n"
+              "the analysis generated) and check 2 (prose correlations trace to the analysis\n"
+              "output) both read the article source, which is not part of this repository.")
         return 0
     tex = open(manuscript, encoding="utf-8").read()
     gen = blocks(open(os.path.join(OUT, "tables.tex"), encoding="utf-8").read())
