@@ -549,7 +549,7 @@ def main(args=None):
     A(r"Every script named in \S\ref{sec:repro}, the coding sheet, the analysis output and "
       r"the primary study's ADANCO project files are in one public repository:")
     A(r"\begin{center}\url{" + REPO + r"}\end{center}")
-    A(r"The repository is self-contained: \texttt{python3 run\_all.sh} reproduces every "
+    A(r"The repository is self-contained: \texttt{./run\_all.sh} reproduces every "
       r"number in this supplement and in the main text from the files it ships with, and no "
       r"step reads anything outside it. The primary institutional dataset is additionally "
       r"deposited at \url{" + ZENODO + r"}.")
