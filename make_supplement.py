@@ -205,6 +205,13 @@ def main(args=None):
     A(r"\usepackage{amsmath}")
     A(r"\bibliographystyle{apalike}")
     A(r"\renewcommand{\arraystretch}{1.12}")
+    # the manuscript cites this document as "Table S2" and "§S9"; number to match
+    A(r"\renewcommand{\thesection}{S\arabic{section}}")
+    A(r"\renewcommand{\thesubsection}{S\arabic{section}.\arabic{subsection}}")
+    A(r"\renewcommand{\thetable}{S\arabic{table}}")
+    # "S10"/"S11" are wider than the contents list reserves for a section number
+    A(r"\usepackage{tocloft}")
+    A(r"\setlength{\cftsecnumwidth}{2.6em}")
     A(r"\setlength{\intextsep}{10pt plus 2pt minus 2pt}")
     A(r"\title{\textbf{Online Supplement}\\[4pt]"
       r"What survives cross-institutional synthesis? Resources, satisfaction and the "
@@ -240,9 +247,12 @@ def main(args=None):
     # ---- S2 search and screening ----
     A(r"\section{Search, retrieval and screening}")
     got = sum(1 for v in retr.values() if v.get("status") in ("retrieved", "have"))
-    A(f"Of the {len(retr)} studies listed in the previous version of this review, {got} full texts "
-      r"were retrieved. Full-text screening then applied the criterion that a study must report a "
-      r"bivariate association between constructs mappable to the framework. Table "
+    # the retrieval log covers every study except the primary one, whose analysis output we
+    # hold directly, so the pool the previous version claimed is one larger than the log
+    A(f"The previous version of this review listed {len(retr) + 1} studies. The primary study's "
+      f"analysis output was already in hand, so {len(retr)} required retrieval, and {got} full "
+      r"texts were obtained. Full-text screening then applied the criterion that a study must "
+      r"report a bivariate association between constructs mappable to the framework. Table "
       r"\ref{tab:screening} records the outcome for every study, including those excluded.")
 
     excl = {
@@ -322,7 +332,8 @@ def main(args=None):
 
     # ---- S4 primary study matrix ----
     A(r"\section{Primary study: full correlation matrix}")
-    A(r"The primary study's five-component inter-construct correlation matrix, read directly from "
+    A(r"Table \ref{tab:adanco} gives the primary study's five-component inter-construct "
+      r"correlation matrix, read directly from "
       f"the ADANCO project output ($N = {adanco['n']}$ courses). The matrix is positive definite "
       f"(minimum eigenvalue {adanco['matrix_min_eigenvalue']:.4f}). The previous version of this "
       r"review reported only seven of these ten cells.")
@@ -341,8 +352,8 @@ def main(args=None):
     A(r"\section{Calibration of the $\beta \rightarrow r$ imputation}")
     A(r"The primary study reports both PLS path coefficients and observed correlations for the "
       r"same cases, so the imputation $\hat{r} = .98\beta + .05\lambda$ can be scored against the "
-      r"quantity it approximates. All ten paths are shown; the main text reports the six largest "
-      r"errors.")
+      r"quantity it approximates. Table \ref{tab:calib_full} shows all ten paths; the main text "
+      r"reports the six largest errors.")
     A(r"\begin{table}[H]\centering")
     A(r"\caption{All ten paths: imputed versus observed}\label{tab:calib_full}")
     A(r"\begin{tabular}{@{}lcccc@{}}\toprule")
@@ -363,7 +374,8 @@ def main(args=None):
     A(r"\section{Cross-implementation check}")
     A(r"Two independent implementations of the same random-effects models: \texttt{metafor} 5.0-1 "
       r"under R 4.6.1, and a Python implementation using \texttt{numpy}/\texttt{scipy}. Agreement "
-      r"to three decimal places is the check on both.")
+      r"to three decimal places is the check on both, and Table \ref{tab:crosscheck} reports "
+      r"every estimate under each.")
     A(r"\begin{table}[H]\centering")
     A(r"\caption{R and Python estimates compared}\label{tab:crosscheck}")
     A(r"\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.6cm}cccc@{}}\toprule")
@@ -386,8 +398,9 @@ def main(args=None):
 
     # ---- S7 full model output ----
     A(r"\section{Full model output}")
-    A(r"Every relationship estimated, including those resting on two samples, which the main "
-      r"text reports only as single-sample or unpooled. They are shown here so that the cost of "
+    A(r"Table \ref{tab:fullout} reports every relationship estimated, including those resting on "
+      r"two samples, which the main text reports only as single-sample or unpooled. They are "
+      r"given here so that the cost of "
       r"the $k \geq 3$ threshold used in the manuscript can be seen: at $k = 2$ the confidence "
       r"intervals are wide enough to be uninformative.")
     A(r"\begin{table}[H]\centering")
@@ -407,8 +420,8 @@ def main(args=None):
     A(r"\section{Tier-1 sensitivity analysis}")
     A(r"The primary analysis pools Moodle studies (Tier 1) with studies of other or generic "
       r"learning management systems (Tier 2), because restricting to Moodle alone costs more "
-      r"precision than the platform distinction appears to buy. This table restates every "
-      r"estimate on Moodle samples alone so that the reader can judge that trade for themselves.")
+      r"precision than the platform distinction appears to buy. Table \ref{tab:tier1} restates "
+      r"every estimate on Moodle samples alone, so that the reader can judge that trade.")
     A(r"\begin{table}[H]\centering")
     A(r"\caption{All samples versus Moodle-only}\label{tab:tier1}")
     A(r"\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.6cm}cccc@{}}\toprule")
@@ -440,7 +453,8 @@ def main(args=None):
           r"evidence that the mapping is substantively correct: four models trained on overlapping "
           r"corpora may share a misconception, and agreement among them cannot establish construct "
           r"validity. We report it because a rule set that independent coders cannot apply "
-          r"consistently is a defective rule set, and that is a claim this test can support.")
+          r"consistently is a defective rule set, and that is a claim this test can support. "
+          r"Table \ref{tab:agreement} reports agreement under both conditions.")
         A(booktabbed(open(tbl_path).read()))
 
         pm = agr.get("per_model", {})
@@ -517,8 +531,9 @@ def main(args=None):
             A(f"Under the primary coding the headline relationship is "
               f"{stats_tex(esc(s['headline_baseline']))}. "
               r"The point estimate proves robust across every recoding tested; the prediction "
-              r"interval does not. The families are set out below, and the full item-level "
-              r"mapping is in \texttt{panel\_sensitivity.py}.")
+              r"interval does not. The families are set out below and summarised in Table "
+              r"\ref{tab:panel_sensitivity}; the full item-level mapping is in "
+              r"\texttt{panel\_sensitivity.py}.")
             for fam, f in sorted(s.get("families", {}).items()):
                 items = ", ".join(f"{i['id']} ({i['votes']})" for i in f["items"])
                 A("")  # blank line, or \noindent has no paragraph to start

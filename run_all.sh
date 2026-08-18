@@ -18,6 +18,9 @@ python3 extract_adanco.py
 step "beta->r imputation scored against the observed correlations"
 python3 calibrate_conversion.py
 
+step "coding sheet and study table from the extracted correlation blocks"
+python3 build_coding_sheet.py
+
 step "random-effects models, Python"
 python3 run_meta.py
 
