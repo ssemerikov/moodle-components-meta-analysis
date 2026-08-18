@@ -1,0 +1,597 @@
+{
+  "headline": "Resources-Satisfaction",
+  "headline_baseline": "k=5, r=0.55, CI [0.41, 0.66], PI [0.19, 0.78]",
+  "families": {
+    "F1": {
+      "description": "Information quality read as content (Information -> Resources)",
+      "n_items": 5,
+      "verdicts": [
+        "contested"
+      ],
+      "headline": "k=5, r=0.56, CI [0.42, 0.67], PI [0.18, 0.79]",
+      "changes": {
+        "AcademicPerformance-Resources": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.64, CI [0.29, 0.84]"
+        },
+        "Assessment-Resources": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.67 (not poolable)"
+        },
+        "Communication-Resources": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.63, CI [-0.13, 0.92]"
+        },
+        "Information-AcademicPerformance": {
+          "baseline": "k=3, r=0.57, CI [0.15, 0.82], PI [-0.97, 1.00]",
+          "under_dissent": "k=1, r=0.40 (not poolable)"
+        },
+        "Information-Assessment": {
+          "baseline": "k=2, r=0.58, CI [-0.84, 0.99]",
+          "under_dissent": "k=1, r=0.48 (not poolable)"
+        },
+        "Information-Communication": {
+          "baseline": "k=3, r=0.45, CI [-0.55, 0.92], PI [-1.00, 1.00]",
+          "under_dissent": "k=1, r=-0.02 (not poolable)"
+        },
+        "Information-Resources": {
+          "baseline": "k=6, r=0.49, CI [0.24, 0.67], PI [-0.26, 0.87]",
+          "under_dissent": "k=1, r=0.11 (not poolable)"
+        },
+        "Information-Satisfaction": {
+          "baseline": "k=2, r=0.63, CI [-0.12, 0.92]",
+          "under_dissent": "relationship absent"
+        },
+        "Resources-Resources": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=5, r=0.55, CI [0.37, 0.69], PI [0.00, 0.84]"
+        },
+        "Resources-Satisfaction": {
+          "baseline": "k=5, r=0.55, CI [0.41, 0.66], PI [0.19, 0.78]",
+          "under_dissent": "k=5, r=0.56, CI [0.42, 0.67], PI [0.18, 0.79]"
+        }
+      },
+      "items": [
+        {
+          "id": "D1",
+          "study": "Alenezi2019Moodle",
+          "construct": "IQ",
+          "primary": "Information",
+          "panel": "Resources",
+          "votes": "4-0",
+          "verdict": "contested"
+        },
+        {
+          "id": "D2",
+          "study": "Almaiah2019",
+          "construct": "Information Quality",
+          "primary": "Information",
+          "panel": "Resources",
+          "votes": "3-1",
+          "verdict": "contested"
+        },
+        {
+          "id": "D3",
+          "study": "Alshammari2020",
+          "construct": "Information Quality",
+          "primary": "Information",
+          "panel": "Resources",
+          "votes": "3-1",
+          "verdict": "contested"
+        },
+        {
+          "id": "D4",
+          "study": "Damnjanovic2015496",
+          "construct": "INFQUAL",
+          "primary": "Information",
+          "panel": "Resources",
+          "votes": "4-0",
+          "verdict": "contested"
+        },
+        {
+          "id": "D5",
+          "study": "Muibi2024",
+          "construct": "OCMSG",
+          "primary": "Information",
+          "panel": "Resources",
+          "votes": "3-1",
+          "verdict": "contested"
+        }
+      ]
+    },
+    "F2": {
+      "description": "Usage counts read as engagement (component -> Engagement)",
+      "n_items": 5,
+      "verdicts": [
+        "substantive"
+      ],
+      "headline": "k=3, r=0.60, CI [0.44, 0.73], PI [-0.30, 0.94]",
+      "changes": {
+        "AcademicPerformance-Engagement": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.40, CI [-0.92, 0.98]"
+        },
+        "Activities-AcademicPerformance": {
+          "baseline": "k=1, r=0.63 (not poolable)",
+          "under_dissent": "relationship absent"
+        },
+        "Communication-Engagement": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.57, CI [-1.00, 1.00]"
+        },
+        "Engagement-Satisfaction": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.44, CI [0.41, 0.47]"
+        },
+        "Resources-AcademicPerformance": {
+          "baseline": "k=5, r=0.50, CI [0.29, 0.67], PI [-0.10, 0.83]",
+          "under_dissent": "k=3, r=0.59, CI [0.46, 0.69], PI [0.16, 0.83]"
+        },
+        "Resources-Communication": {
+          "baseline": "k=6, r=0.52, CI [0.31, 0.68], PI [-0.13, 0.86]",
+          "under_dissent": "k=4, r=0.49, CI [0.30, 0.64], PI [-0.11, 0.83]"
+        },
+        "Resources-Satisfaction": {
+          "baseline": "k=5, r=0.55, CI [0.41, 0.66], PI [0.19, 0.78]",
+          "under_dissent": "k=3, r=0.60, CI [0.44, 0.73], PI [-0.30, 0.94]"
+        }
+      },
+      "items": [
+        {
+          "id": "D6",
+          "study": "Aida2023",
+          "construct": "lecture videos viewed",
+          "primary": "Resources",
+          "panel": "Engagement",
+          "votes": "4-0",
+          "verdict": "substantive"
+        },
+        {
+          "id": "D7",
+          "study": "Aida2023",
+          "construct": "quiz attempts",
+          "primary": "Activities",
+          "panel": "Engagement",
+          "votes": "4-0",
+          "verdict": "substantive"
+        },
+        {
+          "id": "D8",
+          "study": "Nagy2018",
+          "construct": "U",
+          "primary": "Resources",
+          "panel": "Engagement",
+          "votes": "3-1",
+          "verdict": "substantive"
+        },
+        {
+          "id": "D9",
+          "study": "Nagy2018",
+          "construct": "video usage",
+          "primary": "Resources",
+          "panel": "Engagement",
+          "votes": "4-0",
+          "verdict": "substantive"
+        },
+        {
+          "id": "D10",
+          "study": "Yilmaz2023",
+          "construct": "student-content",
+          "primary": "Resources",
+          "panel": "Engagement",
+          "votes": "3-1",
+          "verdict": "substantive"
+        }
+      ]
+    },
+    "F3": {
+      "description": "System-level constructs read as out of scope (-> NotMappable)",
+      "n_items": 3,
+      "verdicts": [
+        "contested"
+      ],
+      "headline": "k=4, r=0.55, CI [0.34, 0.71], PI [-0.10, 0.87]",
+      "changes": {
+        "AcademicPerformance-NotMappable": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.55 (not poolable)"
+        },
+        "Activities-Satisfaction": {
+          "baseline": "k=1, r=0.70 (not poolable)",
+          "under_dissent": "relationship absent"
+        },
+        "Assessment-NotMappable": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.69 (not poolable)"
+        },
+        "Communication-NotMappable": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.55 (not poolable)"
+        },
+        "Information-NotMappable": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.61, CI [-0.05, 0.90]"
+        },
+        "Information-Resources": {
+          "baseline": "k=6, r=0.49, CI [0.24, 0.67], PI [-0.26, 0.87]",
+          "under_dissent": "k=4, r=0.41, CI [-0.03, 0.71], PI [-0.73, 0.95]"
+        },
+        "NotMappable-Satisfaction": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.63, CI [-0.75, 0.99]"
+        },
+        "Resources-AcademicPerformance": {
+          "baseline": "k=5, r=0.50, CI [0.29, 0.67], PI [-0.10, 0.83]",
+          "under_dissent": "k=4, r=0.49, CI [0.15, 0.72], PI [-0.48, 0.92]"
+        },
+        "Resources-Assessment": {
+          "baseline": "k=2, r=0.42, CI [-1.00, 1.00]",
+          "under_dissent": "k=1, r=0.04 (not poolable)"
+        },
+        "Resources-Communication": {
+          "baseline": "k=6, r=0.52, CI [0.31, 0.68], PI [-0.13, 0.86]",
+          "under_dissent": "k=5, r=0.51, CI [0.22, 0.72], PI [-0.35, 0.90]"
+        },
+        "Resources-Satisfaction": {
+          "baseline": "k=5, r=0.55, CI [0.41, 0.66], PI [0.19, 0.78]",
+          "under_dissent": "k=4, r=0.55, CI [0.34, 0.71], PI [-0.10, 0.87]"
+        }
+      },
+      "items": [
+        {
+          "id": "D11",
+          "study": "Alshammari2020",
+          "construct": "E-learning System",
+          "primary": "Resources",
+          "panel": "NotMappable",
+          "votes": "4-0",
+          "verdict": "contested"
+        },
+        {
+          "id": "D12",
+          "study": "Damnjanovic2015496",
+          "construct": "SYSQUAL",
+          "primary": "Resources",
+          "panel": "NotMappable",
+          "votes": "2-2 (tied)",
+          "verdict": "contested"
+        },
+        {
+          "id": "D13",
+          "study": "Rabaa'i2021397",
+          "construct": "SIN",
+          "primary": "Activities",
+          "panel": "NotMappable",
+          "votes": "3-1",
+          "verdict": "contested"
+        }
+      ]
+    },
+    "F4": {
+      "description": "Outcome read as component (AcademicPerformance -> Assessment)",
+      "n_items": 1,
+      "verdicts": [
+        "rejected"
+      ],
+      "headline": "k=5, r=0.55, CI [0.41, 0.66], PI [0.19, 0.78]",
+      "changes": {
+        "Activities-AcademicPerformance": {
+          "baseline": "k=1, r=0.63 (not poolable)",
+          "under_dissent": "relationship absent"
+        },
+        "Activities-Assessment": {
+          "baseline": "k=1, r=-0.01 (not poolable)",
+          "under_dissent": "k=2, r=0.35, CI [-1.00, 1.00]"
+        },
+        "Assessment-Resources": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.38 (not poolable)"
+        },
+        "Resources-AcademicPerformance": {
+          "baseline": "k=5, r=0.50, CI [0.29, 0.67], PI [-0.10, 0.83]",
+          "under_dissent": "k=4, r=0.53, CI [0.24, 0.73], PI [-0.34, 0.91]"
+        }
+      },
+      "items": [
+        {
+          "id": "D14",
+          "study": "Aida2023",
+          "construct": "final exam",
+          "primary": "AcademicPerformance",
+          "panel": "Assessment",
+          "votes": "3-1",
+          "verdict": "rejected"
+        }
+      ]
+    }
+  },
+  "scenarios": {
+    "F2 restricted to behavioural-trace items": {
+      "n_dissents": 2,
+      "headline": "k=5, r=0.55, CI [0.41, 0.66], PI [0.19, 0.78]",
+      "changes": {
+        "AcademicPerformance-Engagement": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.52 (not poolable)"
+        },
+        "Activities-AcademicPerformance": {
+          "baseline": "k=1, r=0.63 (not poolable)",
+          "under_dissent": "relationship absent"
+        },
+        "Resources-AcademicPerformance": {
+          "baseline": "k=5, r=0.50, CI [0.29, 0.67], PI [-0.10, 0.83]",
+          "under_dissent": "k=4, r=0.53, CI [0.24, 0.73], PI [-0.34, 0.91]"
+        }
+      }
+    },
+    "F2 restricted to self-report usage items": {
+      "n_dissents": 3,
+      "headline": "k=3, r=0.60, CI [0.44, 0.73], PI [-0.30, 0.94]",
+      "changes": {
+        "AcademicPerformance-Engagement": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.25 (not poolable)"
+        },
+        "Communication-Engagement": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.57, CI [-1.00, 1.00]"
+        },
+        "Engagement-Satisfaction": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.44, CI [0.41, 0.47]"
+        },
+        "Resources-AcademicPerformance": {
+          "baseline": "k=5, r=0.50, CI [0.29, 0.67], PI [-0.10, 0.83]",
+          "under_dissent": "k=4, r=0.55, CI [0.36, 0.69], PI [0.01, 0.84]"
+        },
+        "Resources-Communication": {
+          "baseline": "k=6, r=0.52, CI [0.31, 0.68], PI [-0.13, 0.86]",
+          "under_dissent": "k=4, r=0.49, CI [0.30, 0.64], PI [-0.11, 0.83]"
+        },
+        "Resources-Satisfaction": {
+          "baseline": "k=5, r=0.55, CI [0.41, 0.66], PI [0.19, 0.78]",
+          "under_dissent": "k=3, r=0.60, CI [0.44, 0.73], PI [-0.30, 0.94]"
+        }
+      }
+    },
+    "substantive only": {
+      "n_dissents": 5,
+      "headline": "k=3, r=0.60, CI [0.44, 0.73], PI [-0.30, 0.94]",
+      "changes": {
+        "AcademicPerformance-Engagement": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.40, CI [-0.92, 0.98]"
+        },
+        "Activities-AcademicPerformance": {
+          "baseline": "k=1, r=0.63 (not poolable)",
+          "under_dissent": "relationship absent"
+        },
+        "Communication-Engagement": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.57, CI [-1.00, 1.00]"
+        },
+        "Engagement-Satisfaction": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.44, CI [0.41, 0.47]"
+        },
+        "Resources-AcademicPerformance": {
+          "baseline": "k=5, r=0.50, CI [0.29, 0.67], PI [-0.10, 0.83]",
+          "under_dissent": "k=3, r=0.59, CI [0.46, 0.69], PI [0.16, 0.83]"
+        },
+        "Resources-Communication": {
+          "baseline": "k=6, r=0.52, CI [0.31, 0.68], PI [-0.13, 0.86]",
+          "under_dissent": "k=4, r=0.49, CI [0.30, 0.64], PI [-0.11, 0.83]"
+        },
+        "Resources-Satisfaction": {
+          "baseline": "k=5, r=0.55, CI [0.41, 0.66], PI [0.19, 0.78]",
+          "under_dissent": "k=3, r=0.60, CI [0.44, 0.73], PI [-0.30, 0.94]"
+        }
+      }
+    },
+    "substantive + contested": {
+      "n_dissents": 13,
+      "headline": "k=3, r=0.62, CI [0.54, 0.69], PI [0.34, 0.80]",
+      "changes": {
+        "AcademicPerformance-Engagement": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.40, CI [-0.92, 0.98]"
+        },
+        "AcademicPerformance-NotMappable": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.55 (not poolable)"
+        },
+        "AcademicPerformance-Resources": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.64, CI [0.29, 0.84]"
+        },
+        "Activities-AcademicPerformance": {
+          "baseline": "k=1, r=0.63 (not poolable)",
+          "under_dissent": "relationship absent"
+        },
+        "Activities-Satisfaction": {
+          "baseline": "k=1, r=0.70 (not poolable)",
+          "under_dissent": "relationship absent"
+        },
+        "Assessment-NotMappable": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.69 (not poolable)"
+        },
+        "Assessment-Resources": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.67 (not poolable)"
+        },
+        "Communication-Engagement": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.57, CI [-1.00, 1.00]"
+        },
+        "Communication-NotMappable": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.55 (not poolable)"
+        },
+        "Communication-Resources": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.63, CI [-0.13, 0.92]"
+        },
+        "Engagement-Satisfaction": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.44, CI [0.41, 0.47]"
+        },
+        "Information-AcademicPerformance": {
+          "baseline": "k=3, r=0.57, CI [0.15, 0.82], PI [-0.97, 1.00]",
+          "under_dissent": "k=1, r=0.40 (not poolable)"
+        },
+        "Information-Assessment": {
+          "baseline": "k=2, r=0.58, CI [-0.84, 0.99]",
+          "under_dissent": "k=1, r=0.48 (not poolable)"
+        },
+        "Information-Communication": {
+          "baseline": "k=3, r=0.45, CI [-0.55, 0.92], PI [-1.00, 1.00]",
+          "under_dissent": "k=1, r=-0.02 (not poolable)"
+        },
+        "Information-Resources": {
+          "baseline": "k=6, r=0.49, CI [0.24, 0.67], PI [-0.26, 0.87]",
+          "under_dissent": "k=1, r=0.11 (not poolable)"
+        },
+        "Information-Satisfaction": {
+          "baseline": "k=2, r=0.63, CI [-0.12, 0.92]",
+          "under_dissent": "relationship absent"
+        },
+        "NotMappable-Resources": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.61, CI [-0.05, 0.90]"
+        },
+        "NotMappable-Satisfaction": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.63, CI [-0.75, 0.99]"
+        },
+        "Resources-AcademicPerformance": {
+          "baseline": "k=5, r=0.50, CI [0.29, 0.67], PI [-0.10, 0.83]",
+          "under_dissent": "k=2, r=0.62, CI [0.23, 0.83]"
+        },
+        "Resources-Assessment": {
+          "baseline": "k=2, r=0.42, CI [-1.00, 1.00]",
+          "under_dissent": "k=1, r=0.04 (not poolable)"
+        },
+        "Resources-Communication": {
+          "baseline": "k=6, r=0.52, CI [0.31, 0.68], PI [-0.13, 0.86]",
+          "under_dissent": "k=3, r=0.47, CI [0.13, 0.71], PI [-0.93, 0.99]"
+        },
+        "Resources-Resources": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=3, r=0.50, CI [-0.02, 0.80], PI [-0.99, 1.00]"
+        },
+        "Resources-Satisfaction": {
+          "baseline": "k=5, r=0.55, CI [0.41, 0.66], PI [0.19, 0.78]",
+          "under_dissent": "k=3, r=0.62, CI [0.54, 0.69], PI [0.34, 0.80]"
+        }
+      }
+    },
+    "every dissent, including the one we reject": {
+      "n_dissents": 14,
+      "headline": "k=3, r=0.62, CI [0.54, 0.69], PI [0.34, 0.80]",
+      "changes": {
+        "AcademicPerformance-Engagement": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.25 (not poolable)"
+        },
+        "AcademicPerformance-NotMappable": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.55 (not poolable)"
+        },
+        "AcademicPerformance-Resources": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.64, CI [0.29, 0.84]"
+        },
+        "Activities-AcademicPerformance": {
+          "baseline": "k=1, r=0.63 (not poolable)",
+          "under_dissent": "relationship absent"
+        },
+        "Activities-Satisfaction": {
+          "baseline": "k=1, r=0.70 (not poolable)",
+          "under_dissent": "relationship absent"
+        },
+        "Assessment-Engagement": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.52 (not poolable)"
+        },
+        "Assessment-NotMappable": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.69 (not poolable)"
+        },
+        "Assessment-Resources": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.67 (not poolable)"
+        },
+        "Communication-Engagement": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.57, CI [-1.00, 1.00]"
+        },
+        "Communication-NotMappable": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=1, r=0.55 (not poolable)"
+        },
+        "Communication-Resources": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.63, CI [-0.13, 0.92]"
+        },
+        "Engagement-Satisfaction": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.44, CI [0.41, 0.47]"
+        },
+        "Information-AcademicPerformance": {
+          "baseline": "k=3, r=0.57, CI [0.15, 0.82], PI [-0.97, 1.00]",
+          "under_dissent": "k=1, r=0.40 (not poolable)"
+        },
+        "Information-Assessment": {
+          "baseline": "k=2, r=0.58, CI [-0.84, 0.99]",
+          "under_dissent": "k=1, r=0.48 (not poolable)"
+        },
+        "Information-Communication": {
+          "baseline": "k=3, r=0.45, CI [-0.55, 0.92], PI [-1.00, 1.00]",
+          "under_dissent": "k=1, r=-0.02 (not poolable)"
+        },
+        "Information-Resources": {
+          "baseline": "k=6, r=0.49, CI [0.24, 0.67], PI [-0.26, 0.87]",
+          "under_dissent": "k=1, r=0.11 (not poolable)"
+        },
+        "Information-Satisfaction": {
+          "baseline": "k=2, r=0.63, CI [-0.12, 0.92]",
+          "under_dissent": "relationship absent"
+        },
+        "NotMappable-Resources": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.61, CI [-0.05, 0.90]"
+        },
+        "NotMappable-Satisfaction": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=2, r=0.63, CI [-0.75, 0.99]"
+        },
+        "Resources-AcademicPerformance": {
+          "baseline": "k=5, r=0.50, CI [0.29, 0.67], PI [-0.10, 0.83]",
+          "under_dissent": "k=2, r=0.62, CI [0.23, 0.83]"
+        },
+        "Resources-Assessment": {
+          "baseline": "k=2, r=0.42, CI [-1.00, 1.00]",
+          "under_dissent": "k=1, r=0.04 (not poolable)"
+        },
+        "Resources-Communication": {
+          "baseline": "k=6, r=0.52, CI [0.31, 0.68], PI [-0.13, 0.86]",
+          "under_dissent": "k=3, r=0.47, CI [0.13, 0.71], PI [-0.93, 0.99]"
+        },
+        "Resources-Resources": {
+          "baseline": "relationship absent",
+          "under_dissent": "k=3, r=0.50, CI [-0.02, 0.80], PI [-0.99, 1.00]"
+        },
+        "Resources-Satisfaction": {
+          "baseline": "k=5, r=0.55, CI [0.41, 0.66], PI [0.19, 0.78]",
+          "under_dissent": "k=3, r=0.62, CI [0.54, 0.69], PI [0.34, 0.80]"
+        }
+      }
+    }
+  },
+  "headline_contributors_touched": [
+    "Damnjanovic2015496",
+    "Nagy2018",
+    "Yilmaz2023"
+  ]
+}

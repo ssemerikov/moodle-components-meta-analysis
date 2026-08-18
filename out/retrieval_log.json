@@ -1,0 +1,201 @@
+{
+  "Damnjanovic2015496": {
+    "status": "FAILED",
+    "doi": "10.1080/10494820.2013.789062",
+    "attempts": [
+      "unpaywall:none",
+      "s2:none"
+    ],
+    "path": null
+  },
+  "Althunibat2023": {
+    "status": "FAILED",
+    "doi": "10.1155/2023/6659245",
+    "attempts": [
+      "direct:403 text/html; charset=UTF-8",
+      "unpaywall:403 text/html; charset=UTF-8",
+      "s2:403 text/html; charset=UTF-8"
+    ],
+    "path": null
+  },
+  "Alshahrani2022": {
+    "status": "FAILED",
+    "doi": "10.3390/app12010074",
+    "attempts": [
+      "direct:403 text/html",
+      "unpaywall:403 text/html",
+      "s2:none"
+    ],
+    "path": null
+  },
+  "Rabaa'i2021397": {
+    "status": "retrieved",
+    "doi": "10.28945/4842",
+    "attempts": [
+      "direct:200 text/html; charset=utf-8",
+      "unpaywall:200 application/pdf 1107014B"
+    ],
+    "path": "/home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/sources/Rabaa'i2021397.pdf"
+  },
+  "Nguyen20243638": {
+    "status": "FAILED",
+    "doi": "10.1080/10494820.2023.2187422",
+    "attempts": [
+      "unpaywall:none",
+      "s2:none"
+    ],
+    "path": null
+  },
+  "Aida2023": {
+    "status": "FAILED",
+    "doi": "10.3390/educsci13101005",
+    "attempts": [
+      "direct:403 text/html",
+      "unpaywall:403 text/html",
+      "s2:403 text/html"
+    ],
+    "path": null
+  },
+  "Poondej201956": {
+    "status": "FAILED",
+    "doi": "10.1108/ITSE-06-2019-0030",
+    "attempts": [
+      "unpaywall:none",
+      "s2:none"
+    ],
+    "path": null
+  },
+  "Bradley2023": {
+    "status": "FAILED",
+    "doi": "10.1002/ase.2276",
+    "attempts": [
+      "unpaywall:403 text/html; charset=UTF-8",
+      "s2:403 text/html; charset=UTF-8"
+    ],
+    "path": null
+  },
+  "Li2024": {
+    "status": "FAILED",
+    "doi": "10.3390/bs14040271",
+    "attempts": [
+      "direct:403 text/html",
+      "unpaywall:403 text/html",
+      "s2:403 text/html"
+    ],
+    "path": null
+  },
+  "Zainil2023": {
+    "status": "retrieved",
+    "doi": "",
+    "attempts": [
+      "direct:200 application/pdf 792682B"
+    ],
+    "path": "/home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/sources/Zainil2023.pdf"
+  },
+  "Shah2024": {
+    "status": "FAILED",
+    "doi": "10.1504/ijlt.2024.137896",
+    "attempts": [
+      "unpaywall:none",
+      "s2:none"
+    ],
+    "path": null
+  },
+  "Rizwan2025": {
+    "status": "FAILED",
+    "doi": "10.1109/ACCESS.2025.3533915",
+    "attempts": [
+      "unpaywall:202 text/html; charset=UTF-8",
+      "s2:202 text/html; charset=UTF-8"
+    ],
+    "path": null
+  },
+  "Eltahir2024": {
+    "status": "retrieved",
+    "doi": "10.34190/ejel.22.9.3639",
+    "attempts": [
+      "direct:200 text/html; charset=utf-8",
+      "unpaywall:200 application/pdf 741591B"
+    ],
+    "path": "/home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/sources/Eltahir2024.pdf"
+  },
+  "Yilmaz2023": {
+    "status": "retrieved",
+    "doi": "10.55982/openpraxis.15.3.578",
+    "attempts": [
+      "unpaywall:200 application/pdf 794754B"
+    ],
+    "path": "/home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/sources/Yilmaz2023.pdf"
+  },
+  "Wang2024": {
+    "status": "FAILED",
+    "doi": "10.1007/s10639-024-12451-2",
+    "attempts": [
+      "unpaywall:none",
+      "s2:none"
+    ],
+    "path": null
+  },
+  "Somabut2024": {
+    "status": "FAILED",
+    "doi": "10.1007/s10639-024-13276-9",
+    "attempts": [
+      "unpaywall:none",
+      "s2:none"
+    ],
+    "path": null
+  },
+  "Costa2023": {
+    "status": "FAILED",
+    "doi": "10.1021/acs.jchemed.2c00741",
+    "attempts": [
+      "unpaywall:403 text/html; charset=UTF-8",
+      "s2:403 text/html; charset=UTF-8"
+    ],
+    "path": null
+  },
+  "Dahlke2024": {
+    "status": "FAILED",
+    "doi": "10.1080/02701960.2024.2378454",
+    "attempts": [
+      "unpaywall:none",
+      "s2:none"
+    ],
+    "path": null
+  },
+  "Guinez-Molinos2024": {
+    "status": "retrieved",
+    "doi": "10.2196/45413",
+    "attempts": [
+      "direct:200 application/pdf 765722B"
+    ],
+    "path": "/home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/sources/Guinez-Molinos2024.pdf"
+  },
+  "Yurtkan2023": {
+    "status": "retrieved",
+    "doi": "10.59277/ROMJIST.2023.2.01",
+    "attempts": [
+      "unpaywall:200 application/pdf 968507B"
+    ],
+    "path": "/home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/sources/Yurtkan2023.pdf"
+  },
+  "Kalaitzopoulou2023": {
+    "status": "FAILED",
+    "doi": "10.3390/info14050287",
+    "attempts": [
+      "direct:403 text/html",
+      "unpaywall:403 text/html",
+      "s2:403 text/html"
+    ],
+    "path": null
+  },
+  "Muibi2024": {
+    "status": "retrieved",
+    "doi": "10.33407/itlt.v99i1.5425",
+    "attempts": [
+      "direct:200 text/plain;charset=UTF-8",
+      "unpaywall:200 application/pdf 738869B"
+    ],
+    "path": "/home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/sources/Muibi2024.pdf"
+  }
+}

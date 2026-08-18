@@ -1,0 +1,100 @@
+{
+  "k_paths": 10,
+  "mean_error": -0.025361970700420018,
+  "mean_absolute_error": 0.09080176048943062,
+  "max_absolute_error": 0.396943831223601,
+  "sign_reversals": 3,
+  "correlation_true_vs_imputed": 0.8946456631519075,
+  "rows": [
+    {
+      "path": "Activities->Assessment",
+      "beta": -0.07545422698422502,
+      "r_true": -0.005711073119449445,
+      "r_imputed": -0.07394514244454052,
+      "error": -0.06823406932509107,
+      "abs_error": 0.06823406932509107,
+      "sign_flip": false
+    },
+    {
+      "path": "Activities->Communication",
+      "beta": 0.8152138839798595,
+      "r_true": 0.7847589056135558,
+      "r_imputed": 0.8489096063002624,
+      "error": 0.06415070068670659,
+      "abs_error": 0.06415070068670659,
+      "sign_flip": false
+    },
+    {
+      "path": "Activities->Information",
+      "beta": -0.032096223100426674,
+      "r_true": 0.02897808710924035,
+      "r_imputed": -0.03145429863841814,
+      "error": -0.060432385747658496,
+      "abs_error": 0.060432385747658496,
+      "sign_flip": true
+    },
+    {
+      "path": "Communication->Assessment",
+      "beta": 0.07149525466252915,
+      "r_true": 0.004331287524137593,
+      "r_imputed": 0.12006534956927857,
+      "error": 0.11573406204514097,
+      "abs_error": 0.11573406204514097,
+      "sign_flip": false
+    },
+    {
+      "path": "Information->Assessment",
+      "beta": 0.4784899658590996,
+      "r_true": 0.47508872231521854,
+      "r_imputed": 0.5189201665419176,
+      "error": 0.0438314442266991,
+      "abs_error": 0.0438314442266991,
+      "sign_flip": false
+    },
+    {
+      "path": "Information->Communication",
+      "beta": -0.033442372157111586,
+      "r_true": -0.016287309195195526,
+      "r_imputed": -0.032773524713969354,
+      "error": -0.016486215518773828,
+      "abs_error": 0.016486215518773828,
+      "sign_flip": false
+    },
+    {
+      "path": "Resources->Activities",
+      "beta": 0.4928226810319338,
+      "r_true": 0.4928226810319319,
+      "r_imputed": 0.5329662274112951,
+      "error": 0.04014354637936318,
+      "abs_error": 0.04014354637936318,
+      "sign_flip": false
+    },
+    {
+      "path": "Resources->Assessment",
+      "beta": -0.00046488901816834185,
+      "r_true": 0.03826656289632377,
+      "r_imputed": -0.000455591237804975,
+      "error": -0.038722154134128745,
+      "abs_error": 0.038722154134128745,
+      "sign_flip": true
+    },
+    {
+      "path": "Resources->Communication",
+      "beta": -0.05983061155190922,
+      "r_true": 0.33830983190272995,
+      "r_imputed": -0.05863399932087103,
+      "error": -0.396943831223601,
+      "abs_error": 0.396943831223601,
+      "sign_flip": true
+    },
+    {
+      "path": "Resources->Information",
+      "beta": 0.12392755561043188,
+      "r_true": 0.10810980889108011,
+      "r_imputed": 0.17144900449822326,
+      "error": 0.06333919560714314,
+      "abs_error": 0.06333919560714314,
+      "sign_flip": false
+    }
+  ]
+}

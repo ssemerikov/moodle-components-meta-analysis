@@ -1,0 +1,17 @@
+# Retrieved full texts: licences differ and they are not ours to redistribute.
+# fetch_sources.py / screen_candidates.py rebuild them from the DOIs they carry.
+sources/
+sources_topup/
+txt/
+txt_topup/
+
+# latexdiff artefact of the manuscript, not an analysis output
+out/diff.tex
+
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Assembles the manuscript .tex from the frozen preamble, the body and out/tables.tex.
+# The manuscript is not part of this repository, so neither is its build script.
+assemble.py

@@ -1,0 +1,87 @@
+{
+  "study_key": "Fadieieva2024418",
+  "source_files": [
+    "result.xls",
+    "bootstrap_result.xls"
+  ],
+  "n": 985,
+  "unit": "course",
+  "measurement_modality": "behavioural_trace",
+  "components": [
+    "Information",
+    "Resources",
+    "Activities",
+    "Communication",
+    "Assessment"
+  ],
+  "correlations": {
+    "Activities|Information": 0.02897808710924035,
+    "Information|Resources": 0.10810980889108011,
+    "Activities|Resources": 0.4928226810319319,
+    "Communication|Information": -0.016287309195195526,
+    "Activities|Communication": 0.7847589056135558,
+    "Communication|Resources": 0.33830983190272995,
+    "Assessment|Information": 0.47508872231521854,
+    "Activities|Assessment": -0.005711073119449445,
+    "Assessment|Resources": 0.03826656289632377,
+    "Assessment|Communication": 0.004331287524137593
+  },
+  "correlation_matrix": [
+    [
+      1.0,
+      0.10810980889108011,
+      0.02897808710924035,
+      -0.016287309195195526,
+      0.47508872231521854
+    ],
+    [
+      0.10810980889108011,
+      1.0,
+      0.4928226810319319,
+      0.33830983190272995,
+      0.03826656289632377
+    ],
+    [
+      0.02897808710924035,
+      0.4928226810319319,
+      1.0,
+      0.7847589056135558,
+      -0.005711073119449445
+    ],
+    [
+      -0.016287309195195526,
+      0.33830983190272995,
+      0.7847589056135558,
+      1.0,
+      0.004331287524137593
+    ],
+    [
+      0.47508872231521854,
+      0.03826656289632377,
+      -0.005711073119449445,
+      0.004331287524137593,
+      1.0
+    ]
+  ],
+  "matrix_min_eigenvalue": 0.19387447326203577,
+  "matrix_positive_definite": true,
+  "missing_cells": [],
+  "path_coefficients": {
+    "Information->Communication": -0.033442372157111586,
+    "Information->Assessment": 0.4784899658590996,
+    "Activities->Information": -0.032096223100426674,
+    "Activities->Communication": 0.8152138839798595,
+    "Activities->Assessment": -0.07545422698422502,
+    "Resources->Information": 0.12392755561043188,
+    "Resources->Activities": 0.4928226810319338,
+    "Resources->Communication": -0.05983061155190922,
+    "Resources->Assessment": -0.00046488901816834185,
+    "Communication->Assessment": 0.07149525466252915
+  },
+  "r_squared": {
+    "Information": 0.012467697204500718,
+    "Activities": 0.2428741949395022,
+    "Communication": 0.6200497575517905,
+    "Assessment": 0.22804798792783193
+  }
+}

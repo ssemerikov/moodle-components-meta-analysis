@@ -1,0 +1,512 @@
+{
+  "all": {
+    "Information-Resources": {
+      "k": 6,
+      "n_total": 2438,
+      "r": 0.4864,
+      "ci_low": 0.2409,
+      "ci_high": 0.6734,
+      "tau2": 0.071,
+      "tau": 0.2664,
+      "Q": 186.518,
+      "df": 5,
+      "p_Q": 0.0,
+      "I2": 96.22,
+      "I2_q_based": 97.32,
+      "pi_low": -0.2636,
+      "pi_high": 0.8699,
+      "p_value": 0.00496,
+      "studies": [
+        "Fadieieva2024418",
+        "Damnjanovic2015496",
+        "Alenezi2019Moodle",
+        "Muibi2024",
+        "Alshammari2020",
+        "Almaiah2019"
+      ]
+    },
+    "Resources-Communication": {
+      "k": 6,
+      "n_total": 2050,
+      "r": 0.521,
+      "ci_low": 0.3085,
+      "ci_high": 0.6839,
+      "tau2": 0.0554,
+      "tau": 0.2353,
+      "Q": 86.207,
+      "df": 5,
+      "p_Q": 0.0,
+      "I2": 94.05,
+      "I2_q_based": 94.2,
+      "pi_low": -0.1321,
+      "pi_high": 0.8587,
+      "p_value": 0.00225,
+      "studies": [
+        "Fadieieva2024418",
+        "Damnjanovic2015496",
+        "Nagy2018",
+        "Yilmaz2023",
+        "Muibi2024",
+        "Wibowo2020"
+      ]
+    },
+    "Resources-Satisfaction": {
+      "k": 5,
+      "n_total": 1058,
+      "r": 0.5483,
+      "ci_low": 0.4143,
+      "ci_high": 0.659,
+      "tau2": 0.0138,
+      "tau": 0.1177,
+      "Q": 14.554,
+      "df": 4,
+      "p_Q": 0.00572,
+      "I2": 73.29,
+      "I2_q_based": 72.52,
+      "pi_low": 0.1888,
+      "pi_high": 0.7782,
+      "p_value": 0.00062,
+      "studies": [
+        "Damnjanovic2015496",
+        "Nagy2018",
+        "Alenezi2019Moodle",
+        "Yilmaz2023",
+        "Wibowo2020"
+      ]
+    },
+    "Resources-AcademicPerformance": {
+      "k": 5,
+      "n_total": 761,
+      "r": 0.502,
+      "ci_low": 0.2887,
+      "ci_high": 0.6678,
+      "tau2": 0.033,
+      "tau": 0.1817,
+      "Q": 19.502,
+      "df": 4,
+      "p_Q": 0.00063,
+      "I2": 82.62,
+      "I2_q_based": 79.49,
+      "pi_low": -0.0955,
+      "pi_high": 0.8336,
+      "p_value": 0.00385,
+      "studies": [
+        "Damnjanovic2015496",
+        "Aida2023",
+        "Nagy2018",
+        "Alenezi2019Moodle",
+        "Muibi2024"
+      ]
+    },
+    "Communication-Satisfaction": {
+      "k": 4,
+      "n_total": 915,
+      "r": 0.5072,
+      "ci_low": 0.1978,
+      "ci_high": 0.7247,
+      "tau2": 0.0458,
+      "tau": 0.2139,
+      "Q": 32.904,
+      "df": 3,
+      "p_Q": 0.0,
+      "I2": 90.65,
+      "I2_q_based": 90.88,
+      "pi_low": -0.4474,
+      "pi_high": 0.9215,
+      "p_value": 0.01572,
+      "studies": [
+        "Damnjanovic2015496",
+        "Nagy2018",
+        "Yilmaz2023",
+        "Wibowo2020"
+      ]
+    },
+    "Information-Communication": {
+      "k": 3,
+      "n_total": 1390,
+      "r": 0.4514,
+      "ci_low": -0.5513,
+      "ci_high": 0.9206,
+      "tau2": 0.1957,
+      "tau": 0.4424,
+      "Q": 158.002,
+      "df": 2,
+      "p_Q": 0.0,
+      "I2": 98.38,
+      "I2_q_based": 98.73,
+      "pi_low": -1.0,
+      "pi_high": 1.0,
+      "p_value": 0.19913,
+      "studies": [
+        "Fadieieva2024418",
+        "Damnjanovic2015496",
+        "Muibi2024"
+      ]
+    },
+    "Information-AcademicPerformance": {
+      "k": 3,
+      "n_total": 548,
+      "r": 0.572,
+      "ci_low": 0.1481,
+      "ci_high": 0.8183,
+      "tau2": 0.0341,
+      "tau": 0.1846,
+      "Q": 12.58,
+      "df": 2,
+      "p_Q": 0.00186,
+      "I2": 85.45,
+      "I2_q_based": 84.1,
+      "pi_low": -0.9718,
+      "pi_high": 0.9979,
+      "p_value": 0.03061,
+      "studies": [
+        "Damnjanovic2015496",
+        "Alenezi2019Moodle",
+        "Muibi2024"
+      ]
+    },
+    "Communication-AcademicPerformance": {
+      "k": 3,
+      "n_total": 494,
+      "r": 0.4916,
+      "ci_low": -0.4103,
+      "ci_high": 0.9073,
+      "tau2": 0.1466,
+      "tau": 0.3829,
+      "Q": 46.608,
+      "df": 2,
+      "p_Q": 0.0,
+      "I2": 95.57,
+      "I2_q_based": 95.71,
+      "pi_low": -0.9999,
+      "pi_high": 1.0,
+      "p_value": 0.1406,
+      "studies": [
+        "Damnjanovic2015496",
+        "Nagy2018",
+        "Muibi2024"
+      ]
+    },
+    "Information-Assessment": {
+      "k": 2,
+      "n_total": 1590,
+      "r": 0.5801,
+      "ci_low": -0.8354,
+      "ci_high": 0.9874,
+      "tau2": 0.0419,
+      "tau": 0.2047,
+      "Q": 32.247,
+      "df": 1,
+      "p_Q": 0.0,
+      "I2": 96.9,
+      "I2_q_based": 96.9,
+      "pi_low": null,
+      "pi_high": null,
+      "p_value": 0.13904,
+      "studies": [
+        "Fadieieva2024418",
+        "Alshammari2020"
+      ]
+    },
+    "Resources-Assessment": {
+      "k": 2,
+      "n_total": 1590,
+      "r": 0.4159,
+      "ci_low": -0.9998,
+      "ci_high": 1.0,
+      "tau2": 0.3265,
+      "tau": 0.5714,
+      "Q": 244.427,
+      "df": 1,
+      "p_Q": 0.0,
+      "I2": 99.59,
+      "I2_q_based": 99.59,
+      "pi_low": null,
+      "pi_high": null,
+      "p_value": 0.47155,
+      "studies": [
+        "Fadieieva2024418",
+        "Alshammari2020"
+      ]
+    },
+    "Information-Satisfaction": {
+      "k": 2,
+      "n_total": 398,
+      "r": 0.6279,
+      "ci_low": -0.1194,
+      "ci_high": 0.921,
+      "tau2": 0.0038,
+      "tau": 0.0619,
+      "Q": 1.689,
+      "df": 1,
+      "p_Q": 0.19367,
+      "I2": 40.81,
+      "I2_q_based": 40.81,
+      "pi_low": null,
+      "pi_high": null,
+      "p_value": 0.05808,
+      "studies": [
+        "Damnjanovic2015496",
+        "Alenezi2019Moodle"
+      ]
+    }
+  },
+  "tier1_only": {
+    "Information-Resources": {
+      "k": 3,
+      "n_total": 1383,
+      "r": 0.5102,
+      "ci_low": -0.4046,
+      "ci_high": 0.9146,
+      "tau2": 0.157,
+      "tau": 0.3962,
+      "Q": 131.529,
+      "df": 2,
+      "p_Q": 0.0,
+      "I2": 97.96,
+      "I2_q_based": 98.48,
+      "pi_low": -0.9999,
+      "pi_high": 1.0,
+      "p_value": 0.13467,
+      "studies": [
+        "Fadieieva2024418",
+        "Damnjanovic2015496",
+        "Alenezi2019Moodle"
+      ]
+    },
+    "Resources-Communication": {
+      "k": 3,
+      "n_total": 1329,
+      "r": 0.4065,
+      "ci_low": -0.0001,
+      "ci_high": 0.6978,
+      "tau2": 0.0254,
+      "tau": 0.1593,
+      "Q": 15.884,
+      "df": 2,
+      "p_Q": 0.00036,
+      "I2": 87.18,
+      "I2_q_based": 87.41,
+      "pi_low": -0.9612,
+      "pi_high": 0.993,
+      "p_value": 0.05001,
+      "studies": [
+        "Fadieieva2024418",
+        "Damnjanovic2015496",
+        "Nagy2018"
+      ]
+    },
+    "Resources-Satisfaction": {
+      "k": 3,
+      "n_total": 487,
+      "r": 0.5551,
+      "ci_low": 0.2492,
+      "ci_high": 0.7603,
+      "tau2": 0.0138,
+      "tau": 0.1173,
+      "Q": 5.615,
+      "df": 2,
+      "p_Q": 0.06036,
+      "I2": 66.53,
+      "I2_q_based": 64.38,
+      "pi_low": -0.841,
+      "pi_high": 0.986,
+      "p_value": 0.01848,
+      "studies": [
+        "Damnjanovic2015496",
+        "Nagy2018",
+        "Alenezi2019Moodle"
+      ]
+    },
+    "Resources-AcademicPerformance": {
+      "k": 4,
+      "n_total": 611,
+      "r": 0.4754,
+      "ci_low": 0.1625,
+      "ci_high": 0.7014,
+      "tau2": 0.0405,
+      "tau": 0.2012,
+      "Q": 17.572,
+      "df": 3,
+      "p_Q": 0.00054,
+      "I2": 85.11,
+      "I2_q_based": 82.93,
+      "pi_low": -0.4395,
+      "pi_high": 0.9062,
+      "p_value": 0.01864,
+      "studies": [
+        "Damnjanovic2015496",
+        "Aida2023",
+        "Nagy2018",
+        "Alenezi2019Moodle"
+      ]
+    },
+    "Communication-Satisfaction": {
+      "k": 2,
+      "n_total": 344,
+      "r": 0.6482,
+      "ci_low": 0.2938,
+      "ci_high": 0.8459,
+      "tau2": 0.0,
+      "tau": 0.0,
+      "Q": 0.461,
+      "df": 1,
+      "p_Q": 0.49703,
+      "I2": 0.0,
+      "I2_q_based": 0.0,
+      "pi_low": null,
+      "pi_high": null,
+      "p_value": 0.03044,
+      "studies": [
+        "Damnjanovic2015496",
+        "Nagy2018"
+      ]
+    },
+    "Information-Communication": {
+      "k": 2,
+      "n_total": 1240,
+      "r": 0.3161,
+      "ci_low": -0.9994,
+      "ci_high": 0.9998,
+      "tau2": 0.2366,
+      "tau": 0.4864,
+      "Q": 95.891,
+      "df": 1,
+      "p_Q": 0.0,
+      "I2": 98.96,
+      "I2_q_based": 98.96,
+      "pi_low": null,
+      "pi_high": null,
+      "p_value": 0.51743,
+      "studies": [
+        "Fadieieva2024418",
+        "Damnjanovic2015496"
+      ]
+    },
+    "Information-AcademicPerformance": {
+      "k": 2,
+      "n_total": 398,
+      "r": 0.6375,
+      "ci_low": 0.2927,
+      "ci_high": 0.8356,
+      "tau2": 0.0,
+      "tau": 0.0,
+      "Q": 0.497,
+      "df": 1,
+      "p_Q": 0.48085,
+      "I2": 0.0,
+      "I2_q_based": 0.0,
+      "pi_low": null,
+      "pi_high": null,
+      "p_value": 0.03004,
+      "studies": [
+        "Damnjanovic2015496",
+        "Alenezi2019Moodle"
+      ]
+    },
+    "Communication-AcademicPerformance": {
+      "k": 2,
+      "n_total": 344,
+      "r": 0.512,
+      "ci_low": -0.9997,
+      "ci_high": 1.0,
+      "tau2": 0.2945,
+      "tau": 0.5426,
+      "Q": 38.776,
+      "df": 1,
+      "p_Q": 0.0,
+      "I2": 97.42,
+      "I2_q_based": 97.42,
+      "pi_low": null,
+      "pi_high": null,
+      "p_value": 0.38345,
+      "studies": [
+        "Damnjanovic2015496",
+        "Nagy2018"
+      ]
+    },
+    "Information-Satisfaction": {
+      "k": 2,
+      "n_total": 398,
+      "r": 0.6279,
+      "ci_low": -0.1194,
+      "ci_high": 0.921,
+      "tau2": 0.0038,
+      "tau": 0.0619,
+      "Q": 1.689,
+      "df": 1,
+      "p_Q": 0.19367,
+      "I2": 40.81,
+      "I2_q_based": 40.81,
+      "pi_low": null,
+      "pi_high": null,
+      "p_value": 0.05808,
+      "studies": [
+        "Damnjanovic2015496",
+        "Alenezi2019Moodle"
+      ]
+    }
+  },
+  "by_modality": {
+    "Information-Resources": {
+      "behavioural_trace": {
+        "k": 1,
+        "r": 0.1081
+      },
+      "self_report": {
+        "k": 5,
+        "r": 0.5509
+      }
+    },
+    "Resources-Communication": {
+      "behavioural_trace": {
+        "k": 1,
+        "r": 0.3383
+      },
+      "self_report": {
+        "k": 5,
+        "r": 0.5506
+      }
+    },
+    "Resources-AcademicPerformance": {
+      "self_report": {
+        "k": 4,
+        "r": 0.5225
+      },
+      "behavioural_trace": {
+        "k": 1,
+        "r": 0.38
+      }
+    },
+    "Information-Communication": {
+      "behavioural_trace": {
+        "k": 1,
+        "r": -0.0163
+      },
+      "self_report": {
+        "k": 2,
+        "r": 0.6315
+      }
+    },
+    "Information-Assessment": {
+      "behavioural_trace": {
+        "k": 1,
+        "r": 0.4751
+      },
+      "self_report": {
+        "k": 1,
+        "r": 0.67
+      }
+    },
+    "Resources-Assessment": {
+      "behavioural_trace": {
+        "k": 1,
+        "r": 0.0383
+      },
+      "self_report": {
+        "k": 1,
+        "r": 0.69
+      }
+    }
+  }
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "study": "Aida2023",
+    "label": "final exam",
+    "gold": "AcademicPerformance"
+  },
+  {
+    "study": "Aida2023",
+    "label": "lecture videos viewed",
+    "gold": "Resources"
+  },
+  {
+    "study": "Aida2023",
+    "label": "quiz attempts",
+    "gold": "Activities"
+  },
+  {
+    "study": "Alenezi2019Moodle",
+    "label": "IQ",
+    "gold": "Information"
+  },
+  {
+    "study": "Alenezi2019Moodle",
+    "label": "NB",
+    "gold": "AcademicPerformance"
+  },
+  {
+    "study": "Alenezi2019Moodle",
+    "label": "SQ",
+    "gold": "Resources"
+  },
+  {
+    "study": "Alenezi2019Moodle",
+    "label": "US",
+    "gold": "Satisfaction"
+  },
+  {
+    "study": "Almaiah2019",
+    "label": "Content Quality",
+    "gold": "Resources"
+  },
+  {
+    "study": "Almaiah2019",
+    "label": "Information Quality",
+    "gold": "Information"
+  },
+  {
+    "study": "Alshammari2020",
+    "label": "E-learning System",
+    "gold": "Resources"
+  },
+  {
+    "study": "Alshammari2020",
+    "label": "Information Quality",
+    "gold": "Information"
+  },
+  {
+    "study": "Alshammari2020",
+    "label": "Instructional Assessment",
+    "gold": "Assessment"
+  },
+  {
+    "study": "Damnjanovic2015496",
+    "label": "COMM",
+    "gold": "Communication"
+  },
+  {
+    "study": "Damnjanovic2015496",
+    "label": "INFQUAL",
+    "gold": "Information"
+  },
+  {
+    "study": "Damnjanovic2015496",
+    "label": "PEROUTC",
+    "gold": "AcademicPerformance"
+  },
+  {
+    "study": "Damnjanovic2015496",
+    "label": "SATISF",
+    "gold": "Satisfaction"
+  },
+  {
+    "study": "Damnjanovic2015496",
+    "label": "SYSQUAL",
+    "gold": "Resources"
+  },
+  {
+    "study": "Fadieieva2024418",
+    "label": "Activities",
+    "gold": "Activities"
+  },
+  {
+    "study": "Fadieieva2024418",
+    "label": "Assessment",
+    "gold": "Assessment"
+  },
+  {
+    "study": "Fadieieva2024418",
+    "label": "Communication",
+    "gold": "Communication"
+  },
+  {
+    "study": "Fadieieva2024418",
+    "label": "Information",
+    "gold": "Information"
+  },
+  {
+    "study": "Fadieieva2024418",
+    "label": "Resources",
+    "gold": "Resources"
+  },
+  {
+    "study": "Muibi2024",
+    "label": "LAA",
+    "gold": "AcademicPerformance"
+  },
+  {
+    "study": "Muibi2024",
+    "label": "OCMSG",
+    "gold": "Information"
+  },
+  {
+    "study": "Muibi2024",
+    "label": "OLOL",
+    "gold": "Resources"
+  },
+  {
+    "study": "Muibi2024",
+    "label": "OLTLLLI",
+    "gold": "Communication"
+  },
+  {
+    "study": "Muibi2024",
+    "label": "course module/study guide",
+    "gold": "Information"
+  },
+  {
+    "study": "Muibi2024",
+    "label": "online library",
+    "gold": "Resources"
+  },
+  {
+    "study": "Muibi2024",
+    "label": "tutor-learner & learner-learner",
+    "gold": "Communication"
+  },
+  {
+    "study": "Nagy2018",
+    "label": "LP",
+    "gold": "AcademicPerformance"
+  },
+  {
+    "study": "Nagy2018",
+    "label": "LTI",
+    "gold": "Communication"
+  },
+  {
+    "study": "Nagy2018",
+    "label": "SAT",
+    "gold": "Satisfaction"
+  },
+  {
+    "study": "Nagy2018",
+    "label": "U",
+    "gold": "Resources"
+  },
+  {
+    "study": "Nagy2018",
+    "label": "video usage",
+    "gold": "Resources"
+  },
+  {
+    "study": "Rabaa'i2021397",
+    "label": "SAT",
+    "gold": "Satisfaction"
+  },
+  {
+    "study": "Rabaa'i2021397",
+    "label": "SIN",
+    "gold": "Activities"
+  },
+  {
+    "study": "Wibowo2020",
+    "label": "Interaction",
+    "gold": "Communication"
+  },
+  {
+    "study": "Wibowo2020",
+    "label": "Learning Content",
+    "gold": "Resources"
+  },
+  {
+    "study": "Wibowo2020",
+    "label": "Satisfaction",
+    "gold": "Satisfaction"
+  },
+  {
+    "study": "Yilmaz2023",
+    "label": "SAT",
+    "gold": "Satisfaction"
+  },
+  {
+    "study": "Yilmaz2023",
+    "label": "student-content",
+    "gold": "Resources"
+  },
+  {
+    "study": "Yilmaz2023",
+    "label": "student-instructor",
+    "gold": "Communication"
+  }
+]

@@ -1,0 +1,11 @@
+# Verified with Python 3.9 on the versions below; nothing here needs a pin to work.
+numpy==2.0.2
+pandas==2.2.3
+scipy==1.15.3
+requests==2.31.0
+xlrd==2.0.2      # reads the ADANCO .xls output; xlrd >= 2.0 is .xls-only, which is what we need
+
+# The cross-check implementation is R, not Python:
+#   install.packages(c("metafor", "jsonlite"))
+# The retrieval steps also use the poppler `pdftotext` binary, and the synthetic coder
+# panel drives the `ollama` CLI. Neither is needed to reproduce the analysis.

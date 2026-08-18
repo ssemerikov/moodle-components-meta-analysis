@@ -1,0 +1,571 @@
+
+====================================================================================================
+DOI: 10.14742/ajet.2741
+TITLE: Investigating the effect of learning styles in a blended e-learning system: An extension of the technology acceptance model (TAM)
+YEAR: 2016  VENUE: Australasian Journal of Educational Technology
+FAMILIES: Interaction, Component/usage
+TXT: /home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/txt_topup/10-14742_ajet-2741.txt
+----------------------------------------------------------------------------------------------------
+[block @line 469, 5 rows]
+context: llinearity
+assumption was not violated.
+
+Table 3
+Descriptive statistics of the model constructs
+Factor            Item            M           SD        Skewness      Kurtosis      Tolerance        VIF
+ITU                 2            5.29        1.287       -1.429        1.801          0.516         1.938
+PU                  3            4.90         1.32       -0.911        0.378          0.523         1.913
+PEOU                4           5.135        1.192       -1.082        1.039          0.533         1.875
+BELSSE              3            5.03        1.294       -0.837        0.237          0.639         1.565
+PS                  3           5.076        1.319       -1.204        1.124          0.497         2.010
+----------------------------------------------------------------------------------------------------
+[block @line 681, 5 rows]
+context: t validity
+Latent factor AVE        CR      Cronbach’s α                     Discriminant validity
+              (>0.5) (>0.7)                   BELSSE             ITU    PEOU        PS             PU
+BELSSE         0.70     0.875        0.786     0.836
+ITU           0.846     0.916        0.817     0.487             0.920
+PEOU          0.593     0.852        0.771      0.59              0.59     0.770
+PS            0.793     0.920        0.870     0.402             0.607     0.594      0.891
+PU            0.701     0.875        0.787     0.421             0.631     0.525      0.670      0.837
+----------------------------------------------------------------------------------------------------
+[block @line 1436, 15 rows]
+context:                                                            Factors
+Latent      Item            Factor loading (>       1          2          3         4        5
+Factor                            0.7)
+ITU         ITU1                 0.917            .360                   .733
+            ITU2                  0.922                                  .816
+PU          PU1                   0.848                                  .565      .610
+            PU2                   0.798                                            .719
+            PU3                   0.864           .424                             .698
+PEOU        PEOU1                 0.755                                                     .644
+            PEOU2                 0.654                                                     .854
+            PEOU3                 0.853           .510                   .326               .471
+            PEOU4                 0.803           .341       .404        .438               .457
+BELSSE      BELSSE1               0.847                      .725                           .310
+            BELSSE2               0.823                      .781
+            BELSSE3               0.839                      .827
+PS          PS1                   0.906           .852
+            PS2                   0.907           .797
+
+====================================================================================================
+DOI: 10.19173/irrodl.v19i1.2886
+TITLE: Evaluation of Online Video Usage and Learning Satisfaction: An Extension of the Technology Acceptance Model
+YEAR: 2018  VENUE: The International Review of Research in Open and Distributed Learning
+FAMILIES: Interaction, Component/usage
+TXT: /home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/txt_topup/10-19173_irrodl-v19i1-2886.txt
+----------------------------------------------------------------------------------------------------
+[block @line 571, 8 rows]
+context: ruct                    PU       PEU        A       SAT        ISE        LLI       LTI        U          LP
+
+
+ Perceived usefulness (PU)               0.8
+                                          22
+ Perceived ease of use (PEU)             0.61    0.79
+ Attitude (A)                            0.59     0.70      0.8
+ Learning satisfaction (SAT)             0.51     0.58      0.55     0.81
+ Internet self-efficacy (ISE)            0.48     0.53      0.45     0.26       0.731
+ Learner-learner interaction             0.39     0.41      0.35     0.53       0.063       0.8
+ Learner-teacher interaction             0.41     0.32      0.33     0.69       0.202      0.49     0.77
+ Video usage (U)                         0.56     0.55      0.65     0.44       0.446      0.33      0.25     1.00
+ Learning performance (LP)              0.06      0.12      0.22     0.35      -0.081      0.22      0.12     0.25        1.00
+----------------------------------------------------------------------------------------------------
+[block @line 699, 7 rows]
+context: on of the Technology Acceptance Model
+                                                                Nagy
+
+
+
+Table 5
+
+Indirect Effects Between Constructs
+
+ Relationships         Indirect effect     p
+ ISE-A                 0.412               0.000
+ ISE-LP                0.087               0.030
+ ISE-SAT               0.223               0.001
+ ISE-U                 0.347               0.000
+ PEU-LP                0.128               0.034
+ PU-LP                 0.090               0.034
+ U-SAT                 0.055               0.044
+
+====================================================================================================
+DOI: 10.3991/ijim.v13i11.10300
+TITLE: Understanding the Quality Determinants that Influence the Intention to Use the Mobile Learning Platforms: A Practical Study
+YEAR: 2019  VENUE: International Journal of Interactive Mobile Technologies (iJIM)
+FAMILIES: IS-Success
+TXT: /home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/txt_topup/10-3991_ijim-v13i11-10300.txt
+----------------------------------------------------------------------------------------------------
+[block @line 612, 6 rows]
+context:     0.839
+
+
+                                     Table 6. Fornell-Larcker Scale.
+                     BI         CQ              IQ     PEOU             PU        QS        SRQ
+ BI               0.741
+ CQ               0.468      0.733
+ IQ               0.748      0.439        0.800
+ PEOU             0.656      0.359        0.650      0.826
+ PU               0.723      0.302        0.720      0.709         0.837
+ QS               0.712      0.448        0.776      0.635         0.735        0.808
+ SRQ              0.554      0.344        0.453      0.546         0.404        0.584     0.789
+----------------------------------------------------------------------------------------------------
+[block @line 623, 5 rows]
+context: .789
+
+                            Table 7. Heterotrait-Monotrait Ratio (HTMT)
+                  BI         CQ            IQ         PEOU          PU          QS         SRQ
+ BI
+ CQ               0.497
+ IQ               0.657      0.569
+ PEOU             0.787      0.454         0.775
+ PU               0.754      0.385         0.713      0.831
+ QS               0.555      0.574         0.743      0.750         0.770
+ SRQ              0.082      0.081         0.105      0.093         0.193       0.091
+----------------------------------------------------------------------------------------------------
+[block @line 632, 5 rows]
+context:    0.093         0.193       0.091
+
+                                     Table 8. Cross-loading results
+
+                       BI       CQ              IQ      PEOU             PU        QS       SRQ
+ BI1                0.795      0.192        0.458       0.424           0.500     0.435     0.239
+ BI2                0.822      0.333        0.668       0.649           0.511     0.648     0.258
+ CQ1                0.275      0.768        0.346       0.305           0.197     0.310     0.204
+ CQ2                0.224      0.766        0.306       0.254           0.214     0.324     0.135
+ CQ3                0.233      0.788        0.280       0.200           0.237     0.271     0.220
+
+====================================================================================================
+DOI: 10.24059/olj.v24i3.2066
+TITLE: Examining Students’ Confidence to Learn Online, Self-Regulation Skills and Perceptions of Satisfaction and Usefulness of Online Classes
+YEAR: 2020  VENUE: Online Learning
+FAMILIES: IS-Success, Interaction, Component/usage
+TXT: /home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/txt_topup/10-24059_olj-v24i3-2066.txt
+----------------------------------------------------------------------------------------------------
+[block @line 403, 7 rows]
+context:         2        3         4         5         6         7     8
+                                      Pearson's r    —
+      1. # online classes
+                                      p-value        —
+                                      Pearson's r 0.084      .95
+                                      Pearson's r 0.118 0.853 *** .908
+                                      Pearson's r 0.101 0.841 *** 0.841 *** .912
+                                      Pearson's r 0.079 0.902 *** 0.807 *** 0.856 *** .902
+                                      Pearson's r 0.210 * 0.560 *** 0.662 *** 0.568 *** 0.623 *** .922
+                                      Pearson's r 0.243 * 0.475 *** 0.568 *** 0.516 *** 0.483 *** 0.710 *** .917
+                                      Pearson's r 0.202 0.482 *** 0.557 *** 0.504 *** 0.530 *** 0.884 *** 0.743 *** .948
+----------------------------------------------------------------------------------------------------
+[block @line 445, 5 rows]
+context: gression Predicting Satisfaction with the Online Platform
+ Predictors            Unstandardized                 SE           Standardized                t           p           Tolerance           VIF
+      Constant              1.998                    .476                                    4.201       <.001
+      LMS SE                 -0.396                 0.208               -0.393              -1.901      0.061              .140            7.128
+      SE learn                0.740                 0.192               0.638                3.850      < .001             .219            4.570
+       SR time               -0.157                 0.186               -0.146              -0.842       0.402             .201            4.979
+            SR                0.559                 0.191               0.577                2.928       0.004             .154            6.474
+----------------------------------------------------------------------------------------------------
+[block @line 474, 5 rows]
+context: ).
+Table 3
+Multiple Regression Predicting Satisfaction with Online Learning
+      Predictors                Unstandardized                    SE             Standardized                 t            P
+            Constant                 1.44                        .595                                       2.42         .018
+              LMS SE                  -0.196                    0.261                 -0.177                -0.753      0.454
+              SE learn                 0.630                    0.241                 0.493                 2.617       0.011
+               SR time                 0.155                    0.233                 0.131                 0.667       0.507
+                    SR                 0.126                    0.239                 0.119                 0.529       0.598
+
+====================================================================================================
+DOI: 10.3991/ijet.v14i03.9732
+TITLE: Extending the Technology Acceptance Model to Understand Students’ Use of Learning Management Systems in Saudi Higher Education
+YEAR: 2019  VENUE: International Journal of Emerging Technologies in Learning (iJET)
+FAMILIES: IS-Success, Component/usage
+TXT: /home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/txt_topup/10-3991_ijet-v14i03-9732.txt
+----------------------------------------------------------------------------------------------------
+[block @line 362, 12 rows]
+context: l to understand students’…
+
+
+                        Table 2. Results of measurement model assessment
+           CR     AVE      AU     BI    CQ     EOA      IA       LS    PEOU   PU    SI    SL    SN
+ AU        .93    .81
+ BI        .96    .86     .64
+ CQ        .89    .67     .57    .62
+ EOA       .87    .64     .45    .55    .67
+ IA        .94    .80     .55    .64    .75    .61
+ LS        .91    .67     .57    .59    .84    .63      .77
+ PEOU      .94    .79     .62    .72    .76    .70      .77      .73
+ PU        .96    .82     .66    .81    .70    .55      .77      .75   .78
+ SI        .92    .73     .57    .65    .75    .61      .82      .82   .74    .79
+ SL        .91    .72     .54    .65    .72    .69      .76      .68   .90    .69   .67
+ SN        .92    .74     .54    .60    .78    .74      .74      .72   .81    .62   .67   .78
+ VD        .92    .73     .44    .53    .78    .65      .67      .70   .72    .56   .66   .68   .83
+
+====================================================================================================
+DOI: 10.28945/4489
+TITLE: Variables Affecting E-Learning Services Quality in Indonesian Higher Education: Students’ Perspectives
+YEAR: 2020  VENUE: Journal of Information Technology Education Research
+FAMILIES: IS-Success, Component/usage
+TXT: /home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/txt_topup/10-28945_4489.txt
+----------------------------------------------------------------------------------------------------
+[block @line 693, 11 rows]
+context: 4. Discriminant validity- Fornell-Larcker criterion
+                  AS    BI            EQ         EM     LMSQ            RE        RS        SA       TQ       US      LC      IN
+ AS           0.783
+ BI           0.370     0.788
+ EQ           0.342     0.426     0.850
+ EM           0.709     0.357     0.423       0.818
+ LMSQ         0.589     0.524     0.659       0.608         0.740
+ RE           0.545     0.280     0.440       0.448         0.413       0.787
+ RS           0.659     0.334     0.554       0.699         0.594       0.685     0.808
+ SA           0.287     0.574     0.411       0.493         0.441       0.214     0.331     0.808
+ TQ           0.856     0.404     0.522       0.904         0.671       0.699     0.881     0.435    0.713
+ US           0.437     0.434     0.600       0.513         0.895       0.294     0.476     0.389    0.534   0.789
+ LC           0.424     0.561     0.588       0.440         0.597       0.296     0.359     0.621    0.467   0.531   0.716
+ IN           0.622     0.517     0.611       0.591         0.947       0.441     0.598     0.408    0.677   0.704   0.565   0.812
+
+====================================================================================================
+DOI: 10.28945/4360
+TITLE: What Drives Successful Social Media in Education and E-learning? A Comparative Study on Facebook and Moodle
+YEAR: 2019  VENUE: Journal of Information Technology Education Research
+FAMILIES: IS-Success, Component/usage
+TXT: /home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/txt_topup/10-28945_4360.txt
+----------------------------------------------------------------------------------------------------
+[block @line 592, 10 rows]
+context: ook and Moodle survey
+                                                        Facebook Survey
+                       Cronbach's α        CR       AVE       FU      IQ            NB        SQ        US
+             FU           0.833           0.883     0.656    0.810
+             IQ           0.838           0.886     0.609    0.663   0.781
+             NB           0.863           0.901     0.645    0.682   0.655         0.803
+             SQ           0.742           0.829     0.494    0.595   0.570         0.503     0.703
+             US           0.733           0.849     0.659    0.682   0.706         0.804     0.661     0.812
+             IQ           0.770           0.853     0.591    0.769
+             MU           0.816           0.878     0.644    0.546   0.802
+             NB           0.792           0.865     0.616    0.665   0.543         0.785
+             SQ           0.659           0.794     0.493    0.669   0.487         0.641     0.702
+             US           0.741           0.851     0.658    0.674   0.474         0.754     0.654     0.811
+
+====================================================================================================
+DOI: 10.14742/ajet.7178
+TITLE: Remodelling the role of facilitating conditions for Google Classroom acceptance: A revision of UTAUT2
+YEAR: 2021  VENUE: Australasian Journal of Educational Technology
+FAMILIES: IS-Success
+TXT: /home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/txt_topup/10-14742_ajet-7178.txt
+----------------------------------------------------------------------------------------------------
+[block @line 567, 5 rows]
+context: e 3
+Heterotrait-monotrait ratio values
+ Variables         BI            EE             FC          HM           HT           SI           UB
+ BI                   0
+ EE                   0.719       0
+ FC                   0.699       0.830        0
+ HM                   0.709       0.796        0.705        0
+ HT                   0.836       0.689        0.643        0.562        0
+ SI                   0.550       0.689        0.721        0.513        0.691        0
+ UB                   0.510       0.836        0.740        0.670        0.656        0.590        0
+----------------------------------------------------------------------------------------------------
+[block @line 708, 6 rows]
+context: ion, while facilitating conditions determined only
+habit.
+
+Table 7
+Coefficient of determination for significant paths
+ Variable                                R2                          R2 (adjusted)
+ Behavioural intention                  0.617                        0.605
+ Effort expectancy                      0.548                        0.543
+ Hedonic motivation                     0.349                        0.345
+ Habit                                  0.292                        0.288
+ Social influence                       0.486                        0.476
+ Use behaviour                          0.297                        0.293
+
+====================================================================================================
+DOI: 10.29333/iji.2022.15157a
+TITLE: Investigating the Influence of Intrinsic Motivation on Behavioral Intention and Actual Use of Technology in Moodle Platforms
+YEAR: 2021  VENUE: International Journal of Instruction
+FAMILIES: IS-Success, Component/usage
+TXT: /home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/txt_topup/10-29333_iji-2022-15157a.txt
+----------------------------------------------------------------------------------------------------
+[block @line 440, 6 rows]
+context:            0.743
+Social
+             S2         0.874
+Influence                            0.829         0.896
+             S3         0.819
+             FC1        0.791
+Facilitating FC2        0.878
+Conditions FC3          0.866        0.899         0.917          0.735
+             HT1        0.765                                     0.666
+Habit                                0.856         0.888
+             CT1        0.819                                     0.676
+Competency CT2          0.890        0.763         0.862
+             AT1        0.884                                     0.683
+----------------------------------------------------------------------------------------------------
+[block @line 455, 5 rows]
+context: 52
+             AT1        0.884                                     0.683
+Autonomy
+                                     0.764         0.865
+            AT2         0.883
+            AT4         0.699
+            RT1         0.894                                     0.823
+Relatedness RT2         0.938        0.892         0.933
+Intention   BI2         0.846        0.786         0.875
+            AU1         0.859                                     0.782
+Actual Use                           0.725         0.878
+----------------------------------------------------------------------------------------------------
+[block @line 478, 8 rows]
+context:         1013
+
+
+Table 2
+Heterotrait-Monotrait ratio (HTMT) results
+                                   AT        BI   CT   EE   FC   HT PE     RT   SI      AU
+AT
+BI                                 0.714
+CT                                 0.590     0.624
+EE                                 0.563     0.4800.206
+FC                                 0.408     0.2430.1690.503
+HT                                 0.592     0.4190.2670.5080.832
+PE                                 0.613     0.4630.3490.7050.4460.439
+RT                                 0.505     0.4340.4600.3460.1740.2250.409
+SI                                 0.557     0.3980.2520.7770.6760.6160.7980.341
+AU                                 0.487     0.7690.4510.3040.1060.1180.3030.3680.206
+
+====================================================================================================
+DOI: 10.28945/4659
+TITLE: The Effects of UTAUT and Usability Qualities on Students’ Use of Learning Management Systems in Saudi Tertiary Education
+YEAR: 2020  VENUE: Journal of Information Technology Education Research
+FAMILIES: IS-Success, Interaction, Component/usage
+TXT: /home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/txt_topup/10-28945_4659.txt
+----------------------------------------------------------------------------------------------------
+[block @line 906, 11 rows]
+context:       Table 4. The Fornell-Larcker Criterion Result
+                            AU BI           EE      FC     IQ      IA      ESI SL         SN      PE      SI     VD
+ Actual Use                 0.76
+ Behavioural Intention      0.57    0.90
+ Effort Expectancy          0.49    0.58    0.87
+ Facilitating Conditions    0.55    0.56    0.62    0.73
+ Information Quality        0.47    0.54    0.53    0.58   0.88
+ Instructional Assessment   0.50    0.52    0.54    0.62   0.67    0.83
+ E-learning System          0.40    0.54    0.42    0.52   0.58    0.69    0.85
+ System Learnability        0.55    0.59    0.75    0.65   0.69    0.66    0.57   0.82
+ System Navigation          0.51    0.54    0.63    0.66   0.62    0.64    0.60   0.70    0.79
+ Performance Expectancy     0.55    0.78    0.57    0.57   0.62    0.57    0.56   0.60    0.55    0.82
+ Social Influence           0.58    0.51    0.40    0.51   0.50    0.48    0.40   0.49    0.43    0.55    0.77
+ Visual Design              0.44    0.43    0.48    0.54   0.63    0.62    0.56   0.67    0.70    0.45    0.41   0.84
+----------------------------------------------------------------------------------------------------
+[block @line 935, 10 rows]
+context: 
+                                      Table 5. The HTMT Results
+         AU        BI       EE         FC           IQ       IA           ESI      SL        SN           PE       SI
+ AU
+ BI     0.683
+ EE     0.593    0.637
+ FC     0.668    0.614      0.678
+ IQ     0.557    0.577      0.575    0.666
+ IA     0.604    0.567      0.597    0.721         0.723
+ ESI    0.468    0.559      0.447     0.62         0.617   0.762
+ SL     0.678    0.648      0.845    0.827         0.767   0.739        0.641
+ SN     0.636    0.604      0.710    0.786         0.693   0.728        0.675     0.795
+ PE     0.684    0.771      0.638    0.660         0.703   0.652        0.624     0.694    0.638
+  SI    0.753    0.597      0.481    0.642         0.586   0.566        0.474     0.593    0.532         0.671
+ VD     0.537    0.460      0.529    0.643         0.686   0.684        0.608     0.751    0.793         0.519   0.491
+
+====================================================================================================
+DOI: 10.28945/4842
+TITLE: Students’ Continuance Intention to Use Moodle: An Expectation-Confirmation Model Approach
+YEAR: 2021  VENUE: Interdisciplinary Journal of Information Knowledge and Management
+FAMILIES: IS-Success, Component/usage
+TXT: /home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/txt_topup/10-28945_4842.txt
+----------------------------------------------------------------------------------------------------
+[block @line 798, 9 rows]
+context:     Cronbach’s Composite
+  Items                              Loading      p-value                             AVE
+                                                               Alpha      Reliability
+  Confirmation (CON)                                           0.871      0.912       0.722
+  CON1                               0.829        0.000
+  CON2                               0.809        0.000
+  CON3                               0.889        0.000
+  CON4                               0.869        0.000
+  Systems Interactivity (SIN)                                  0.874          0.923          0.799
+  SIN1                               0.891        0.000
+  SIN2                               0.890        0.000
+  SIN3                               0.901        0.000
+----------------------------------------------------------------------------------------------------
+[block @line 818, 39 rows]
+context:   Cronbach’s Composite
+  Items                               Loading      p-value                             AVE
+                                                                Alpha      Reliability
+  Performance Expectancy (PE)                                   0.890      0.924       0.752
+  PE1                          0.858               0.000
+  PE2                          0.901               0.000
+  PE3                          0.880               0.000
+  PE4                          0.828               0.000
+  Satisfaction (SAT)                                            0.835           0.906          0.759
+  SAT1                         0.750               0.000
+  SAT2                         0.924               0.000
+  SAT3                         0.927               0.000
+  Effort Expectancy (EE)                                        0.918           0.944          0.803
+  EE1                          0.876               0.000
+  EE2                          0.898               0.000
+  EE3                          0.884               0.000
+  EE4                          0.926               0.000
+----------------------------------------------------------------------------------------------------
+[block @line 881, 10 rows]
+context: 
+                    Table 4. Fornell and Larcker discriminant validity criterion
+           ATT      CAX       CON     CI      EE       FC      PE       SAT      SEF      SN      SIN
+  ATT      0.962
+  CAX      -0.534   0.833
+  CON      0.617    -0.678    0.850
+  CI       0.651    -0.637    0.775   0.925
+  EE       0.502    -0.597    0.614   0.659   0.896
+  FC       0.664    -0.523    0.633   0.706   0.599    0.962
+  PE       0.645    -0.58     0.697   0.715   0.663    0.678   0.867
+  SAT      0.522    -0.621    0.713   0.673   0.596    0.594   0.652    0.871
+  SEF      0.616    -0.518    0.623   0.613   0.593    0.623   0.659    0.524    0.952
+  SN       0.462    -0.419    0.404   0.441   0.337    0.457   0.384    0.371    0.363    0.867
+  SIN      0.474    -0.639    0.614   0.631   0.645    0.552   0.616    0.701    0.487    0.338   0.894
+
+====================================================================================================
+DOI: 10.34105/j.kmel.2020.12.003
+TITLE: The moderating effect of gender and age on the students’ acceptance of learning management systems in Saudi higher education
+YEAR: 2020  VENUE: Knowledge Management & E-Learning An International Journal
+FAMILIES: IS-Success, Component/usage
+TXT: /home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/txt_topup/10-34105_j-kmel-2020-12-003.txt
+----------------------------------------------------------------------------------------------------
+[block @line 740, 12 rows]
+context:                              Older Students
+                                      Students             Students
+               CR        AVE        CR      AVE          CR      AVE       CR        AVE
+   AU          0.94      0.84       0.92    0.79         0.93    0.81      0.93      0.80
+    BI         0.95      0.82       0.97    0.88         0.96    0.86      0.96      0.86
+    CQ         0.89      0.68       0.89    0.66         0.90    0.68      0.88      0.66
+   EOA         0.89      0.67       0.87    0.62         0.87    0.63      0.88      0.65
+    IA         0.95      0.82       0.94    0.79         0.94    0.79      0.95      0.82
+    LS         0.93      0.72       0.90    0.63         0.92    0.70      0.89      0.62
+  PEOU         0.95      0.82       0.93    0.77         0.94    0.79      0.93      0.77
+    PU         0.96      0.82       0.96    0.82         0.96    0.83      0.96      0.82
+    SI         0.93      0.77       0.91    0.71         0.92    0.74      0.91      0.72
+    SL         0.91      0.73       0.91    0.72         0.92    0.74      0.91      0.71
+    SN         0.92      0.75       0.92    0.73         0.93    0.76      0.91      0.72
+   VD          0.93      0.76       0.91    0.72         0.92    0.75      0.91      0.71
+----------------------------------------------------------------------------------------------------
+[block @line 785, 11 rows]
+context: lidity for gender groups
+                                             Male Students
+         AU       BI      CQ     EOA        IA     LS PEOU           PU       SI      SL       SN    VD
+AU      0.92
+ BI     0.58    0.90
+ CQ     0.56    0.59     0.82
+EOA     0.42    0.53     0.63    0.82
+ IA     0.59    0.58     0.69    0.53     0.91
+ LS     0.57    0.56     0.75    0.54     0.73   0.85
+PEOU    0.56    0.69     0.73    0.65     0.71   0.68    0.90
+PU      0.63    0.76     0.67    0.50     0.74   0.72    0.75       0.91
+SI      0.60    0.60     0.70    0.54     0.75   0.79    0.73       0.74    0.88
+SL      0.56    0.64     0.65    0.64     0.72   0.64    0.84       0.68    0.68     0.85
+SN      0.54    0.64     0.73    0.68     0.73   0.71    0.76       0.66    0.68     0.74    0.87
+VD      0.49    0.55     0.72    0.57     0.65   0.68    0.70       0.61    0.69     0.65    0.76    0.87
+----------------------------------------------------------------------------------------------------
+[block @line 799, 11 rows]
+context:     0.65    0.76    0.87
+                                           Female Students
+         AU       BI      CQ     EOA        IA    LS PEOU            PU       SI      SL       SN    VD
+AU      0.89
+ BI     0.59    0.94
+ CQ     0.45    0.54     0.81
+EOA     0.36    0.46     0.51    0.79
+ IA     0.43    0.61     0.63    0.52     0.89
+ LS     0.45    0.53     0.69    0.52     0.67    0.80
+PEOU    0.55    0.66     0.62    0.56     0.69    0.62      0.88
+PU      0.59    0.77     0.59    0.47     0.70    0.65      0.70    0.91
+SI      0.45    0.61     0.61    0.50     0.72    0.68      0.62    0.71    0.84
+SL      0.42    0.57     0.59    0.55     0.66    0.55      0.77    0.60    0.54     0.85
+SN      0.43    0.50     0.63    0.58     0.63    0.58      0.71    0.51    0.53     0.65    0.86
+VD      0.33    0.45     0.64    0.53     0.57    0.57      0.62    0.45    0.52     0.56    0.72    0.85
+
+====================================================================================================
+DOI: 10.19173/irrodl.v16i3.1984
+TITLE: The use of a mobile learning management system at an online university and its effect on learning satisfaction and achievement
+YEAR: 2015  VENUE: The International Review of Research in Open and Distributed Learning
+FAMILIES: IS-Success
+TXT: /home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/txt_topup/10-19173_irrodl-v16i3-1984.txt
+----------------------------------------------------------------------------------------------------
+[block @line 538, 10 rows]
+context: h
+instrument.
+
+Table 4
+
+Correlation Matrices and Discriminant Validity
+
+Variable       AVE         SE          PI           SN          RA          SA          PU     PEU      BI         SA         LA
+SE             .69         .83*
+PI             .66         .53         .80*
+SN             .67         .30         .39          .82*
+RA             .74         .32         .38          .63         .86*
+SA             .57         .38         .39          .46         .65         .76*
+PU             .74         .39         .43          .56         .65         .53         .82*
+PEU            .74         .40         .42          .63         .73         .57         .67    .81*
+BI             .70         .69         .54          .39         .44         .53         .50    .55      .83*
+SA             .72         .37         .40          .54         .67         .66         .73    .67      .49        .87*
+LA             .70         .39         .44          .54         .69         .64         .76    .69      .53        .87        .88*
+----------------------------------------------------------------------------------------------------
+[block @line 622, 9 rows]
+context:            BI                       LS                        LA
+A       Direct       Indirect       Total       Direct Indirect Total Direct Indirect Total Direct Indirect Total Direct Indirect Total
+SE      .664*                       .664*       -.098 .245* .147*            .136* .136*           .119*    .119*        .120* .120*
+PI      .100*                       .100*       .019      .037        .056              .053*   .053*           .046      .046              .046    .046
+SN      .040                        .040        .232* .015            .247*             .209*   .209*           .182*     .182*             .184*   .184*
+RA      -.080                       -.080       .553* -.037           .516*             .425*   .425*           .370*     .370*             .375*   .375*
+SA      .330*                       .330*       .027 .122*            .149*             .144*   .144*           .125*     .125*             .127*   .127*
+PEU                                             .369*                 .369* .059 .308           .367*           .319*     .319*             .324*   .324*
+PU                                                                             .836*            .836*           .728*     .728*             .738*   .738*
+BI                                                                                                      .870*             .870* .187* .695*         .882*
+LS                                                                                                                                .799*             .799*
+
+====================================================================================================
+DOI: 10.24310/innoeduca.2023.v9i2.15647
+TITLE: Acceptance and use of cloud-based virtual platforms by higher education vocational school students: application of the UTAUT model with a PLS-SEM approach
+YEAR: 2023  VENUE: Innoeduca International Journal of Technology and Educational Innovation
+FAMILIES: Component/usage
+TXT: /home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/txt_topup/10-24310_innoeduca-2023-v9i2-15647.txt
+----------------------------------------------------------------------------------------------------
+[block @line 327, 21 rows]
+context:                        Validity
+                Fornell-Larcker Criterion
+                      EE                    0.867                                                                        Valid
+                      PE                    0.753       0.921                                                            Valid
+                      SI                    0.689       0.646       0.856                                                Valid
+                      FC                    0.677       0.632       0.702       0.863                                    Valid
+                      BI                    0.572       0.600       0.632       0.680        0.959                       Valid
+                      AUB                   0.718       0.679       0.709       0.750        0.798       0.896           Valid
+                      EE1                   0.887       0.663       0.585       0.610        0.421       0.590           Valid
+                      EE2                   0.771       0.602       0.644       0.544        0.324       0.538           Valid
+                      EE3                   0.910       0.676       0.562       0.591        0.561       0.674           Valid
+                      EE4                   0.900       0.681       0.641       0.639        0.602       0.696           Valid
+                      PE1                   0.741       0.902       0.567       0.578        0.542       0.622           Valid
+                      PE2                   0.681       0.948       0.588       0.613        0.573       0.625           Valid
+                      PE3                   0.667       0.913       0.632       0.572        0.543       0.645           Valid
+                      SI1                   0.726       0.599       0.838       0.689        0.509       0.714           Valid
+                      SI2                   0.481       0.513       0.873       0.548        0.570       0.523           Valid
+
+====================================================================================================
+DOI: 10.1371/journal.pone.0285315
+TITLE: Student satisfaction and academic efficacy during online learning with the mediating effect of student engagement: A multi-country study
+YEAR: 2023  VENUE: PLoS ONE
+FAMILIES: IS-Success, Interaction, Component/usage
+TXT: /home/cc/Dropbox/Conference&/2026/Springer_journals/(Sep 11, Major revision)Hybrid - Educational Research for Policy and Practice/paper14/source/meta/txt_topup/10-1371_journal-pone-0285315.txt
+----------------------------------------------------------------------------------------------------
+[block @line 367, 6 rows]
+context: %)      6 (1.1%)
+PhD n(%)             16 (1.1%)         12 (1.3%)       5 (1.2%)       17 (2.9%)       43 (8.3%)         18 (1.5%)           0 (0%)           3 (0.6%)      23 (4.4%)
+Z score of factors
+Course Content       0.343 (0.760)     -0.740          -0.292 (0.787) 0.065 (0.692)   0.162 (0.773)     0.084 (0.634)       0.199 (0.588)    -0.099        0.097 (0.778)
+Interaction          0.358 (0.802)     -0.738          -0.292 (0.854) 0.109 (0.772)   0.183 (0.832)     0.043 (0.692)       0.168 (0.648)    -0.018        0.010 (0.823)
+Student              0.286 (0.770)     -0.614          -0.249 (0.941) -0.065          0.098 (0.878)     -0.012 (0.860)      0.209 (0.731)    0.061 (0.671) 0.254 (0.838)
+ELearning            0.055 (0.161)     -0.095          -0.044 (0.198) -0.034          0.019 (0.184)     -0.012 (0.200)      0.021 (0.162)    0.023 (0.151) 0.053 (0.179)
+Academic efficacy 0.301 (0.776)        -0.412          -0.133 (0.677) 0.194 (0.605)   0.176 (0.769)     -0.185 (0.723)      -0.041 (0.604)   0.047 (0.431) 0.015 (0.820)
+Student              0.207 (0.684)     -0.218          -0.005 (0.518) 0.114 (0.518)   0.226 (0.628)     -0.148 (0.546)      -0.136 (0.474)   0.006 (0.340) -0.129

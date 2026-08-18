@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{Synthetic coder panel: agreement with the primary coding}
+\label{tab:agreement}
+\begin{tabular}{@{}llcccc@{}}
+\hline
+\textbf{Condition} & \textbf{Model (developer)} & \textbf{\textit{n}} & \textbf{Agreement} & \textbf{$\kappa$} & \textbf{Not named$^{b}$} \\
+\hline
+rules & gemma4 (Google) & 42 & 1.00 & 1.00 & 6/6 \\
+rules & gpt-oss:120b-cloud (OpenAI) & 42 & 1.00 & 1.00 & 6/6 \\
+rules & minimax-m3 (MiniMax) & 42 & 0.98 & 0.97 & 5/6 \\
+rules & nemotron-3-ultra (NVIDIA) & 42 & 0.95 & 0.94 & 6/6 \\
+blind & gemma4 (Google) & 42 & 0.69 & 0.63 & 4/6 \\
+blind & gpt-oss:120b-cloud (OpenAI) & 42 & 0.69 & 0.64 & 3/6 \\
+blind & minimax-m3 (MiniMax) & 42 & 0.71 & 0.66 & 4/6 \\
+blind & nemotron-3-ultra (NVIDIA) & 42 & 0.69 & 0.63 & 3/6 \\
+\hline
+rules & \textit{panel majority} & 42 & 1.00 & 0.96$^{a}$ & -- \\
+blind & \textit{panel majority} & 42 & 0.67 & 0.84$^{a}$ & -- \\
+\hline
+\multicolumn{6}{p{0.9\linewidth}}{\textit{Note.} $\kappa$ = Cohen's kappa against the primary coding. $^{a}$Fleiss' kappa among the four models. ``rules'' supplies the published mapping rules in the prompt; ``blind'' supplies only the framework definitions. $^{b}$Agreement restricted to the constructs the rules do \textit{not} name verbatim, for which the task is inference rather than lookup.} \\
+\end{tabular}
+\end{table}

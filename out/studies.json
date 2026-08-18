@@ -1,0 +1,128 @@
+{
+  "Fadieieva2024418": {
+    "n": 985,
+    "unit": "course",
+    "modality": "behavioural_trace",
+    "platform": "Moodle",
+    "tier": 1,
+    "country": "Ukraine",
+    "year": 2024,
+    "level": "higher",
+    "source": "ADANCO result.xls, Inter-Construct Correlations"
+  },
+  "Damnjanovic2015496": {
+    "n": 255,
+    "unit": "student",
+    "modality": "self_report",
+    "platform": "Moodle",
+    "tier": 1,
+    "country": "Serbia/Multiple",
+    "year": 2015,
+    "level": "higher",
+    "source": "Table 3, Fornell-Larcker"
+  },
+  "Rabaa'i2021397": {
+    "n": 387,
+    "unit": "student",
+    "modality": "self_report",
+    "platform": "Moodle",
+    "tier": 1,
+    "country": "Kuwait",
+    "year": 2021,
+    "level": "higher",
+    "source": "Table 4, Fornell-Larcker"
+  },
+  "Aida2023": {
+    "n": 124,
+    "unit": "student",
+    "modality": "behavioural_trace",
+    "platform": "Moodle",
+    "tier": 1,
+    "country": "Japan",
+    "year": 2023,
+    "level": "higher",
+    "source": "Section 3.1, Pearson correlations"
+  },
+  "Nagy2018": {
+    "n": 89,
+    "unit": "student",
+    "modality": "self_report",
+    "platform": "Moodle",
+    "tier": 1,
+    "country": "Hungary",
+    "year": 2018,
+    "level": "higher",
+    "source": "Table 4, correlation matrix",
+    "doi": "10.19173/irrodl.v19i1.2886"
+  },
+  "Alenezi2019Moodle": {
+    "n": 143,
+    "unit": "student",
+    "modality": "self_report",
+    "platform": "Moodle",
+    "tier": 1,
+    "country": "Iraq",
+    "year": 2019,
+    "level": "higher",
+    "source": "Moodle survey block, Fornell-Larcker",
+    "doi": "10.28945/4360"
+  },
+  "Yilmaz2023": {
+    "n": 212,
+    "unit": "student",
+    "modality": "self_report",
+    "platform": "LMS-generic",
+    "tier": 2,
+    "country": "Turkey",
+    "year": 2023,
+    "level": "higher",
+    "source": "Table 1, correlation matrix"
+  },
+  "Muibi2024": {
+    "n": 150,
+    "unit": "student",
+    "modality": "self_report",
+    "platform": "LMS-mixed",
+    "tier": 2,
+    "country": "Nigeria",
+    "year": 2024,
+    "level": "higher",
+    "source": "Table 2, Pearson correlation matrix"
+  },
+  "Alshammari2020": {
+    "n": 605,
+    "unit": "student",
+    "modality": "self_report",
+    "platform": "Blackboard",
+    "tier": 2,
+    "country": "Saudi Arabia",
+    "year": 2020,
+    "level": "higher",
+    "source": "Table 4, Fornell-Larcker",
+    "doi": "10.28945/4659"
+  },
+  "Wibowo2020": {
+    "n": 359,
+    "unit": "student",
+    "modality": "self_report",
+    "platform": "LMS-generic",
+    "tier": 2,
+    "country": "Indonesia",
+    "year": 2020,
+    "level": "higher",
+    "source": "Table 4, Fornell-Larcker",
+    "doi": "10.28945/4489"
+  },
+  "Almaiah2019": {
+    "n": 300,
+    "unit": "student",
+    "modality": "self_report",
+    "platform": "LMS-mobile",
+    "tier": 2,
+    "country": "Jordan",
+    "year": 2019,
+    "level": "higher",
+    "source": "Table 6, Fornell-Larcker",
+    "doi": "10.3991/ijim.v13i11.10300"
+  }
+}

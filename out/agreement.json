@@ -1,0 +1,210 @@
+{
+  "per_model": {
+    "rules|gemma4:cloud": {
+      "n": 42,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "n_not_named_in_rules": 6,
+      "agreement_not_named": 1.0
+    },
+    "rules|gpt-oss:120b-cloud": {
+      "n": 42,
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "n_not_named_in_rules": 6,
+      "agreement_not_named": 1.0
+    },
+    "rules|minimax-m3:cloud": {
+      "n": 42,
+      "agreement": 0.9762,
+      "kappa": 0.9712,
+      "n_not_named_in_rules": 6,
+      "agreement_not_named": 0.8333
+    },
+    "rules|nemotron-3-ultra:cloud": {
+      "n": 42,
+      "agreement": 0.9524,
+      "kappa": 0.9426,
+      "n_not_named_in_rules": 6,
+      "agreement_not_named": 1.0
+    },
+    "blind|gemma4:cloud": {
+      "n": 42,
+      "agreement": 0.6905,
+      "kappa": 0.6321,
+      "n_not_named_in_rules": 6,
+      "agreement_not_named": 0.6667
+    },
+    "blind|gpt-oss:120b-cloud": {
+      "n": 42,
+      "agreement": 0.6905,
+      "kappa": 0.6422,
+      "n_not_named_in_rules": 6,
+      "agreement_not_named": 0.5
+    },
+    "blind|minimax-m3:cloud": {
+      "n": 42,
+      "agreement": 0.7143,
+      "kappa": 0.6642,
+      "n_not_named_in_rules": 6,
+      "agreement_not_named": 0.6667
+    },
+    "blind|nemotron-3-ultra:cloud": {
+      "n": 42,
+      "agreement": 0.6905,
+      "kappa": 0.6333,
+      "n_not_named_in_rules": 6,
+      "agreement_not_named": 0.5
+    }
+  },
+  "panel": {
+    "rules": {
+      "n_items": 42,
+      "majority_agreement": 1.0,
+      "ties": 0,
+      "fleiss_kappa": 0.9569
+    },
+    "blind": {
+      "n_items": 42,
+      "majority_agreement": 0.6667,
+      "ties": 1,
+      "fleiss_kappa": 0.8413
+    }
+  },
+  "disagreements": [
+    {
+      "condition": "blind",
+      "item": "Aida2023|final exam",
+      "primary": "AcademicPerformance",
+      "panel_majority": "Assessment",
+      "votes": {
+        "Assessment": 3,
+        "AcademicPerformance": 1
+      }
+    },
+    {
+      "condition": "blind",
+      "item": "Aida2023|lecture videos viewed",
+      "primary": "Resources",
+      "panel_majority": "Engagement",
+      "votes": {
+        "Engagement": 4
+      }
+    },
+    {
+      "condition": "blind",
+      "item": "Aida2023|quiz attempts",
+      "primary": "Activities",
+      "panel_majority": "Engagement",
+      "votes": {
+        "Engagement": 4
+      }
+    },
+    {
+      "condition": "blind",
+      "item": "Alenezi2019Moodle|IQ",
+      "primary": "Information",
+      "panel_majority": "Resources",
+      "votes": {
+        "Resources": 4
+      }
+    },
+    {
+      "condition": "blind",
+      "item": "Almaiah2019|Information Quality",
+      "primary": "Information",
+      "panel_majority": "Resources",
+      "votes": {
+        "Information": 1,
+        "Resources": 3
+      }
+    },
+    {
+      "condition": "blind",
+      "item": "Alshammari2020|E-learning System",
+      "primary": "Resources",
+      "panel_majority": "NotMappable",
+      "votes": {
+        "NotMappable": 4
+      }
+    },
+    {
+      "condition": "blind",
+      "item": "Alshammari2020|Information Quality",
+      "primary": "Information",
+      "panel_majority": "Resources",
+      "votes": {
+        "Information": 1,
+        "Resources": 3
+      }
+    },
+    {
+      "condition": "blind",
+      "item": "Damnjanovic2015496|INFQUAL",
+      "primary": "Information",
+      "panel_majority": "Resources",
+      "votes": {
+        "Resources": 4
+      }
+    },
+    {
+      "condition": "blind",
+      "item": "Damnjanovic2015496|SYSQUAL",
+      "primary": "Resources",
+      "panel_majority": "NotMappable",
+      "votes": {
+        "NotMappable": 2,
+        "Resources": 2
+      }
+    },
+    {
+      "condition": "blind",
+      "item": "Muibi2024|OCMSG",
+      "primary": "Information",
+      "panel_majority": "Resources",
+      "votes": {
+        "Resources": 3,
+        "Information": 1
+      }
+    },
+    {
+      "condition": "blind",
+      "item": "Nagy2018|U",
+      "primary": "Resources",
+      "panel_majority": "Engagement",
+      "votes": {
+        "Engagement": 3,
+        "Resources": 1
+      }
+    },
+    {
+      "condition": "blind",
+      "item": "Nagy2018|video usage",
+      "primary": "Resources",
+      "panel_majority": "Engagement",
+      "votes": {
+        "Engagement": 4
+      }
+    },
+    {
+      "condition": "blind",
+      "item": "Rabaa'i2021397|SIN",
+      "primary": "Activities",
+      "panel_majority": "NotMappable",
+      "votes": {
+        "NotMappable": 3,
+        "Activities": 1
+      }
+    },
+    {
+      "condition": "blind",
+      "item": "Yilmaz2023|student-content",
+      "primary": "Resources",
+      "panel_majority": "Engagement",
+      "votes": {
+        "Engagement": 3,
+        "Activities": 1
+      }
+    }
+  ]
+}

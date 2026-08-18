@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this analysis or its data, please cite the paper."
+title: "Reproduction package: what survives cross-institutional synthesis? Resources, satisfaction and the measurement-modality problem in research on Moodle course design"
+abstract: >-
+  Scripts, coding sheet and data for a meta-analysis of Moodle components and student
+  outcomes across 11 independent samples and 48 effect sizes, including the primary
+  study's ADANCO project output, a calibration of the beta-to-r imputation against
+  observed correlations for the same cases, two independent implementations of the
+  random-effects models, and a synthetic coder panel testing the reproducibility of the
+  construct mapping rules.
+type: software
+license: MIT
+repository-code: "https://github.com/ssemerikov/moodle-components-meta-analysis"
+keywords:
+  - meta-analysis
+  - Moodle
+  - learning management systems
+  - course design
+  - student satisfaction
+  - prediction interval
+  - reproducibility
+authors:
+  - family-names: Semerikov
+    given-names: Serhiy O.
+    orcid: "https://orcid.org/0000-0003-0789-0272"
+  - family-names: Nechypurenko
+    given-names: Pavlo P.
+    orcid: "https://orcid.org/0000-0001-5397-6523"
+  - family-names: Vakaliuk
+    given-names: Tetiana A.
+    orcid: "https://orcid.org/0000-0001-6825-4697"
+  - family-names: Mintii
+    given-names: Iryna S.
+    orcid: "https://orcid.org/0000-0003-3586-4311"
+  - family-names: Fadieieva
+    given-names: Liliia O.
+    orcid: "https://orcid.org/0000-0003-4906-2539"
+references:
+  - type: data
+    title: "KSPU Moodle activities and marks, 2020-2022"
+    doi: "10.5281/zenodo.10938019"
+    authors:
+      - family-names: Fadieieva
+        given-names: Liliia O.
+      - family-names: Semerikov
+        given-names: Serhiy O.
