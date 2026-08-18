@@ -52,13 +52,13 @@ def tex_stat(s):
 DISSENTS = [
     # F1 - the panel reads DeLone-McLean "information quality" as the quality of
     # the content the system delivers, not as the course's orienting material.
-    {"id": "D1", "family": "F1", "study": "Alenezi2019Moodle", "construct": "IQ",
+    {"id": "D1", "family": "F1", "study": "Al-Azawei2019Moodle", "construct": "IQ",
      "primary": "Information", "panel": "Resources", "votes": "4-0",
      "verdict": "contested"},
-    {"id": "D2", "family": "F1", "study": "Almaiah2019", "construct": "Information Quality",
+    {"id": "D2", "family": "F1", "study": "Alshurideh2019", "construct": "Information Quality",
      "primary": "Information", "panel": "Resources", "votes": "3-1",
      "verdict": "contested"},
-    {"id": "D3", "family": "F1", "study": "Alshammari2020", "construct": "Information Quality",
+    {"id": "D3", "family": "F1", "study": "Alshehri2020", "construct": "Information Quality",
      "primary": "Information", "panel": "Resources", "votes": "3-1",
      "verdict": "contested"},
     {"id": "D4", "family": "F1", "study": "Damnjanovic2015496", "construct": "INFQUAL",
@@ -87,7 +87,7 @@ DISSENTS = [
      "verdict": "substantive"},
     # F3 - the panel treats whole-system quality constructs as outside a
     # component framework. Defensible, and one of the three votes was tied.
-    {"id": "D11", "family": "F3", "study": "Alshammari2020", "construct": "E-learning System",
+    {"id": "D11", "family": "F3", "study": "Alshehri2020", "construct": "E-learning System",
      "primary": "Resources", "panel": "NotMappable", "votes": "4-0",
      "verdict": "contested"},
     {"id": "D12", "family": "F3", "study": "Damnjanovic2015496", "construct": "SYSQUAL",

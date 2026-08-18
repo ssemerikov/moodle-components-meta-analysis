@@ -67,10 +67,10 @@ def main():
     cite = {
         "Fadieieva2024418": r"\citet{Fadieieva2024418}", "Damnjanovic2015496": r"\citet{Damnjanovic2015496}",
         "Rabaa'i2021397": r"\citet{Rabaa'i2021397}", "Aida2023": r"\citet{Aida2023}",
-        "Nagy2018": r"\citet{Nagy2018}", "Alenezi2019Moodle": r"\citet{Alenezi2019}",
+        "Nagy2018": r"\citet{Nagy2018}", "Al-Azawei2019Moodle": r"\citet{Al-Azawei2019}",
         "Yilmaz2023": r"\citet{Yilmaz2023}", "Muibi2024": r"\citet{Muibi2024}",
-        "Alshammari2020": r"\citet{Alshammari2020}", "Wibowo2020": r"\citet{Wibowo2020}",
-        "Almaiah2019": r"\citet{Almaiah2019}",
+        "Alshehri2020": r"\citet{Alshehri2020}", "Wibowo2020": r"\citet{Wibowo2020}",
+        "Alshurideh2019": r"\citet{Alshurideh2019}",
     }
     counts = defaultdict(int)
     for r in rows:

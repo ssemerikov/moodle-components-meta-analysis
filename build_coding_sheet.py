@@ -34,7 +34,7 @@ STUDIES = {
     "Nagy2018": dict(n=89, unit="student", modality="self_report", platform="Moodle",
                      tier=1, country="Hungary", year=2018, level="higher",
                      source="Table 4, correlation matrix", doi="10.19173/irrodl.v19i1.2886"),
-    "Alenezi2019Moodle": dict(n=143, unit="student", modality="self_report", platform="Moodle",
+    "Al-Azawei2019Moodle": dict(n=143, unit="student", modality="self_report", platform="Moodle",
                               tier=1, country="Iraq", year=2019, level="higher",
                               source="Moodle survey block, Fornell-Larcker", doi="10.28945/4360"),
     "Yilmaz2023": dict(n=212, unit="student", modality="self_report", platform="LMS-generic",
@@ -43,13 +43,13 @@ STUDIES = {
     "Muibi2024": dict(n=150, unit="student", modality="self_report", platform="LMS-mixed",
                       tier=2, country="Nigeria", year=2024, level="higher",
                       source="Table 2, Pearson correlation matrix"),
-    "Alshammari2020": dict(n=605, unit="student", modality="self_report", platform="Blackboard",
+    "Alshehri2020": dict(n=605, unit="student", modality="self_report", platform="Blackboard",
                            tier=2, country="Saudi Arabia", year=2020, level="higher",
                            source="Table 4, Fornell-Larcker", doi="10.28945/4659"),
     "Wibowo2020": dict(n=359, unit="student", modality="self_report", platform="LMS-generic",
                        tier=2, country="Indonesia", year=2020, level="higher",
                        source="Table 4, Fornell-Larcker", doi="10.28945/4489"),
-    "Almaiah2019": dict(n=300, unit="student", modality="self_report", platform="LMS-mobile",
+    "Alshurideh2019": dict(n=300, unit="student", modality="self_report", platform="LMS-mobile",
                         tier=2, country="Jordan", year=2019, level="higher",
                         source="Table 6, Fornell-Larcker", doi="10.3991/ijim.v13i11.10300"),
 }
@@ -95,11 +95,11 @@ ROWS = [
     ("Nagy2018", "Communication-AcademicPerformance", "M4", "M7", "LTI~LP; LLI~LP", [0.12, 0.22]),
 
     # --- Alenezi 2019, Moodle survey block only ---
-    ("Alenezi2019Moodle", "Information-Resources",     "M1", "M2", "IQ~SQ", [0.669]),
-    ("Alenezi2019Moodle", "Information-Satisfaction",  "M1", "M6", "IQ~US", [0.674]),
-    ("Alenezi2019Moodle", "Resources-Satisfaction",    "M2", "M6", "SQ~US", [0.654]),
-    ("Alenezi2019Moodle", "Information-AcademicPerformance", "M1", "M7", "IQ~NB", [0.665]),
-    ("Alenezi2019Moodle", "Resources-AcademicPerformance",  "M2", "M7", "SQ~NB", [0.641]),
+    ("Al-Azawei2019Moodle", "Information-Resources",     "M1", "M2", "IQ~SQ", [0.669]),
+    ("Al-Azawei2019Moodle", "Information-Satisfaction",  "M1", "M6", "IQ~US", [0.674]),
+    ("Al-Azawei2019Moodle", "Resources-Satisfaction",    "M2", "M6", "SQ~US", [0.654]),
+    ("Al-Azawei2019Moodle", "Information-AcademicPerformance", "M1", "M7", "IQ~NB", [0.665]),
+    ("Al-Azawei2019Moodle", "Resources-AcademicPerformance",  "M2", "M7", "SQ~NB", [0.641]),
 
     # --- Yilmaz 2023 (tier 2) ---
     ("Yilmaz2023", "Communication-Satisfaction", "M4", "M6", "student-instructor~SAT; student-student~SAT", [0.404, 0.213]),
@@ -115,9 +115,9 @@ ROWS = [
     ("Muibi2024", "Resources-Communication",    "M2", "M4", "OLOL~OLTLLLI", [0.494]),
 
     # --- Alshammari 2020 (tier 2, Blackboard) - the Assessment evidence ---
-    ("Alshammari2020", "Information-Assessment", "M1", "M5", "Information Quality~Instructional Assessment", [0.67]),
-    ("Alshammari2020", "Information-Resources",  "M1", "M2", "Information Quality~E-learning System", [0.58]),
-    ("Alshammari2020", "Resources-Assessment",   "M2", "M5", "E-learning System~Instructional Assessment", [0.69]),
+    ("Alshehri2020", "Information-Assessment", "M1", "M5", "Information Quality~Instructional Assessment", [0.67]),
+    ("Alshehri2020", "Information-Resources",  "M1", "M2", "Information Quality~E-learning System", [0.58]),
+    ("Alshehri2020", "Resources-Assessment",   "M2", "M5", "E-learning System~Instructional Assessment", [0.69]),
 
     # --- Wibowo 2020 (tier 2) ---
     ("Wibowo2020", "Resources-Satisfaction",     "M2", "M6", "Learning Content~Satisfaction", [0.621]),
@@ -125,7 +125,7 @@ ROWS = [
     ("Wibowo2020", "Resources-Communication",    "M2", "M4", "Learning Content~Interaction", [0.565]),
 
     # --- Almaiah 2019 (tier 2) ---
-    ("Almaiah2019", "Information-Resources", "M1", "M2", "Information Quality~Content Quality", [0.439]),
+    ("Alshurideh2019", "Information-Resources", "M1", "M2", "Information Quality~Content Quality", [0.439]),
 ]
 
 

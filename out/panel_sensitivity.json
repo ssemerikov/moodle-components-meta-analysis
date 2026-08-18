@@ -54,7 +54,7 @@
       "items": [
         {
           "id": "D1",
-          "study": "Alenezi2019Moodle",
+          "study": "Al-Azawei2019Moodle",
           "construct": "IQ",
           "primary": "Information",
           "panel": "Resources",
@@ -63,7 +63,7 @@
         },
         {
           "id": "D2",
-          "study": "Almaiah2019",
+          "study": "Alshurideh2019",
           "construct": "Information Quality",
           "primary": "Information",
           "panel": "Resources",
@@ -72,7 +72,7 @@
         },
         {
           "id": "D3",
-          "study": "Alshammari2020",
+          "study": "Alshehri2020",
           "construct": "Information Quality",
           "primary": "Information",
           "panel": "Resources",
@@ -240,7 +240,7 @@
       "items": [
         {
           "id": "D11",
-          "study": "Alshammari2020",
+          "study": "Alshehri2020",
           "construct": "E-learning System",
           "primary": "Resources",
           "panel": "NotMappable",

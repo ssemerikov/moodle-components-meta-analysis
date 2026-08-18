@@ -55,7 +55,7 @@
     "source": "Table 4, correlation matrix",
     "doi": "10.19173/irrodl.v19i1.2886"
   },
-  "Alenezi2019Moodle": {
+  "Al-Azawei2019Moodle": {
     "n": 143,
     "unit": "student",
     "modality": "self_report",
@@ -89,7 +89,7 @@
     "level": "higher",
     "source": "Table 2, Pearson correlation matrix"
   },
-  "Alshammari2020": {
+  "Alshehri2020": {
     "n": 605,
     "unit": "student",
     "modality": "self_report",
@@ -113,7 +113,7 @@
     "source": "Table 4, Fornell-Larcker",
     "doi": "10.28945/4489"
   },
-  "Almaiah2019": {
+  "Alshurideh2019": {
     "n": 300,
     "unit": "student",
     "modality": "self_report",

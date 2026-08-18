@@ -29,9 +29,9 @@ REPO = "https://github.com/ssemerikov/moodle-components-meta-analysis"
 ZENODO = "https://doi.org/10.5281/zenodo.10938019"
 
 # The coding sheet's study keys are its own identifiers and are not always the BibTeX
-# key. Alenezi2019Moodle is the Moodle arm of a study that also reports a Facebook arm;
+# key. Al-Azawei2019Moodle is the Moodle arm of a study that also reports a Facebook arm;
 # both arms cite the one entry.
-CITE_KEY = {"Alenezi2019Moodle": "Alenezi2019"}
+CITE_KEY = {"Al-Azawei2019Moodle": "Al-Azawei2019"}
 
 _BIBKEYS = None
 _WARNED = set()

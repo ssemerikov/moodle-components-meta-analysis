@@ -102,7 +102,7 @@
     },
     {
       "condition": "blind",
-      "item": "Alenezi2019Moodle|IQ",
+      "item": "Al-Azawei2019Moodle|IQ",
       "primary": "Information",
       "panel_majority": "Resources",
       "votes": {
@@ -111,7 +111,7 @@
     },
     {
       "condition": "blind",
-      "item": "Almaiah2019|Information Quality",
+      "item": "Alshurideh2019|Information Quality",
       "primary": "Information",
       "panel_majority": "Resources",
       "votes": {
@@ -121,7 +121,7 @@
     },
     {
       "condition": "blind",
-      "item": "Alshammari2020|E-learning System",
+      "item": "Alshehri2020|E-learning System",
       "primary": "Resources",
       "panel_majority": "NotMappable",
       "votes": {
@@ -130,7 +130,7 @@
     },
     {
       "condition": "blind",
-      "item": "Alshammari2020|Information Quality",
+      "item": "Alshehri2020|Information Quality",
       "primary": "Information",
       "panel_majority": "Resources",
       "votes": {

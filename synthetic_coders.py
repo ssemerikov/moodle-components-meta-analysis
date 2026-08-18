@@ -40,10 +40,10 @@ LABELS = ["Information", "Resources", "Activities", "Communication", "Assessment
 
 # published construct names, so a coder sees what a reader of the paper would
 EXPAND = {
-    ("Alenezi2019Moodle", "IQ"): "Information Quality",
-    ("Alenezi2019Moodle", "SQ"): "System Quality",
-    ("Alenezi2019Moodle", "US"): "User Satisfaction",
-    ("Alenezi2019Moodle", "NB"): "Net Benefits (learning gains)",
+    ("Al-Azawei2019Moodle", "IQ"): "Information Quality",
+    ("Al-Azawei2019Moodle", "SQ"): "System Quality",
+    ("Al-Azawei2019Moodle", "US"): "User Satisfaction",
+    ("Al-Azawei2019Moodle", "NB"): "Net Benefits (learning gains)",
     ("Damnjanovic2015496", "INFQUAL"): "Information Quality",
     ("Damnjanovic2015496", "COMM"): "Communicativeness",
     ("Damnjanovic2015496", "SYSQUAL"): "System Quality",
@@ -63,8 +63,8 @@ EXPAND = {
     ("Wibowo2020", "LC"): "Learning Content",
     ("Wibowo2020", "IN"): "Interaction",
     ("Wibowo2020", "SA"): "Satisfaction",
-    ("Almaiah2019", "IQ"): "Information Quality",
-    ("Almaiah2019", "CQ"): "Content Quality",
+    ("Alshurideh2019", "IQ"): "Information Quality",
+    ("Alshurideh2019", "CQ"): "Content Quality",
     ("Yilmaz2023", "student-content"): "Student-content interaction",
     ("Yilmaz2023", "student-instructor"): "Student-instructor interaction",
     ("Yilmaz2023", "student-student"): "Student-student interaction",

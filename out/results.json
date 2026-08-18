@@ -19,10 +19,10 @@
       "studies": [
         "Fadieieva2024418",
         "Damnjanovic2015496",
-        "Alenezi2019Moodle",
+        "Al-Azawei2019Moodle",
         "Muibi2024",
-        "Alshammari2020",
-        "Almaiah2019"
+        "Alshehri2020",
+        "Alshurideh2019"
       ]
     },
     "Resources-Communication": {
@@ -69,7 +69,7 @@
       "studies": [
         "Damnjanovic2015496",
         "Nagy2018",
-        "Alenezi2019Moodle",
+        "Al-Azawei2019Moodle",
         "Yilmaz2023",
         "Wibowo2020"
       ]
@@ -94,7 +94,7 @@
         "Damnjanovic2015496",
         "Aida2023",
         "Nagy2018",
-        "Alenezi2019Moodle",
+        "Al-Azawei2019Moodle",
         "Muibi2024"
       ]
     },
@@ -161,7 +161,7 @@
       "p_value": 0.03061,
       "studies": [
         "Damnjanovic2015496",
-        "Alenezi2019Moodle",
+        "Al-Azawei2019Moodle",
         "Muibi2024"
       ]
     },
@@ -205,7 +205,7 @@
       "p_value": 0.13904,
       "studies": [
         "Fadieieva2024418",
-        "Alshammari2020"
+        "Alshehri2020"
       ]
     },
     "Resources-Assessment": {
@@ -226,7 +226,7 @@
       "p_value": 0.47155,
       "studies": [
         "Fadieieva2024418",
-        "Alshammari2020"
+        "Alshehri2020"
       ]
     },
     "Information-Satisfaction": {
@@ -247,7 +247,7 @@
       "p_value": 0.05808,
       "studies": [
         "Damnjanovic2015496",
-        "Alenezi2019Moodle"
+        "Al-Azawei2019Moodle"
       ]
     }
   },
@@ -271,7 +271,7 @@
       "studies": [
         "Fadieieva2024418",
         "Damnjanovic2015496",
-        "Alenezi2019Moodle"
+        "Al-Azawei2019Moodle"
       ]
     },
     "Resources-Communication": {
@@ -315,7 +315,7 @@
       "studies": [
         "Damnjanovic2015496",
         "Nagy2018",
-        "Alenezi2019Moodle"
+        "Al-Azawei2019Moodle"
       ]
     },
     "Resources-AcademicPerformance": {
@@ -338,7 +338,7 @@
         "Damnjanovic2015496",
         "Aida2023",
         "Nagy2018",
-        "Alenezi2019Moodle"
+        "Al-Azawei2019Moodle"
       ]
     },
     "Communication-Satisfaction": {
@@ -401,7 +401,7 @@
       "p_value": 0.03004,
       "studies": [
         "Damnjanovic2015496",
-        "Alenezi2019Moodle"
+        "Al-Azawei2019Moodle"
       ]
     },
     "Communication-AcademicPerformance": {
@@ -443,7 +443,7 @@
       "p_value": 0.05808,
       "studies": [
         "Damnjanovic2015496",
-        "Alenezi2019Moodle"
+        "Al-Azawei2019Moodle"
       ]
     }
   },
