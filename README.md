@@ -68,9 +68,13 @@ it should be empty.
 | `make_tables.py` | `out/results*.json` | `out/tables.tex` | no |
 | `make_supplement.py` | all of `out/` | the article's online supplement | no |
 | `check_numbers.py` | the manuscript, `out/` | verification report | no |
+| `make_anon_bib.py` | the manuscript's `references.bib` | its blinded counterpart | no |
 
 The four network steps are retrieval, not analysis. Their results are committed, so the chain reproduces
 without them — `run_all.sh` skips them.
+
+The last two read the manuscript, which is not part of this repository; in a standalone clone they
+explain that and exit 0 rather than fail. Neither is in `run_all.sh`.
 
 ## Data
 

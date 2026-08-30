@@ -175,14 +175,20 @@ def parse_args():
                     help="the .tex file to write (default: %(default)s)")
     ap.add_argument("--bib", default=None,
                     help="BibTeX database without the .bib suffix, as \\bibliography needs "
-                         "it; default: references.bib resolved relative to --out")
+                         "it; default: references.bib, or references_anon.bib under --anon, "
+                         "resolved relative to --out")
+    ap.add_argument("--anon", action="store_true",
+                    help="blind the supplement for double-blind review: cite the anonymised "
+                         "bibliography and withhold the repository and dataset addresses, "
+                         "whose URLs carry the corresponding author's name")
     return ap.parse_args()
 
 
 def main(args=None):
     args = args or parse_args()
     out_path = os.path.abspath(args.out)
-    bib = args.bib or os.path.relpath(os.path.join(SRC, "references"),
+    stem = "references_anon" if args.anon else "references"
+    bib = args.bib or os.path.relpath(os.path.join(SRC, stem),
                                       os.path.dirname(out_path))
     rows = list(csv.DictReader(open(os.path.join(HERE, "coding_sheet.csv"))))
     studies = json.load(open(os.path.join(OUT, "studies.json")))
@@ -561,13 +567,22 @@ def main(args=None):
 
     # ---- S11 data and code availability ----
     A(r"\section{Data and code availability}")
-    A(r"Every script named in \S\ref{sec:repro}, the coding sheet, the analysis output and "
-      r"the primary study's ADANCO project files are in one public repository:")
-    A(r"\begin{center}\url{" + REPO + r"}\end{center}")
-    A(r"The repository is self-contained: \texttt{./run\_all.sh} reproduces every "
-      r"number in this supplement and in the main text from the files it ships with, and no "
-      r"step reads anything outside it. The primary institutional dataset is additionally "
-      r"deposited at \url{" + ZENODO + r"}.")
+    lead = (r"Every script named in \S\ref{sec:repro}, the coding sheet, the analysis output "
+            r"and the primary study's ADANCO project files are in one public repository")
+    tail = (r"The repository is self-contained: \texttt{./run\_all.sh} reproduces every "
+            r"number in this supplement and in the main text from the files it ships with, and "
+            r"no step reads anything outside it. The primary institutional dataset is "
+            r"additionally deposited ")
+    if args.anon:
+        # Both URLs carry the corresponding author's name or resolve to a page listing
+        # all five authors, so neither can appear in a file the reviewers see.
+        A(lead + r", whose address is withheld here to preserve anonymity and has been "
+                 r"provided to the editorial office.")
+        A(tail + r"in a public data repository, likewise withheld here.")
+    else:
+        A(lead + r":")
+        A(r"\begin{center}\url{" + REPO + r"}\end{center}")
+        A(tail + r"at \url{" + ZENODO + r"}.")
     A(r"Two things are deliberately absent. Full texts of the reviewed studies are not "
       r"redistributed, because their licences differ; \texttt{fetch\_sources.py} and "
       r"\texttt{screen\_candidates.py} carry every DOI and download URL, and "
